@@ -1,14 +1,14 @@
 {
   "processing_version": "v6.21",
   "schema_version": 2,
-  "updated_at": "2026-11-29T07:14:48.737938+08:00",
+  "updated_at": "2026-11-29T12:56:10.912954+08:00",
   "today": "2026-11-29",
-  "count": 691,
+  "count": 690,
   "counts": {
-    "active": 220,
+    "active": 223,
     "upcoming": 8,
-    "verify": 409,
-    "expired": 54
+    "verify": 413,
+    "expired": 46
   },
   "disclaimer": "資料來自近期固定保底文章、動態新聞／官方消息列表、近 30 天逐來源 Google 新聞 RSS 搜尋及已確認的結構化優惠資料。自動擷取可能因媒體防爬、網頁結構變動而漏抓；日期不完整者列為待確認。活動品項、限量、門市、會員條件與兌換規則請以來源原文及店家公告為準。",
   "deals": [
@@ -27,18 +27,22 @@
       "article_url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=4935",
       "source_urls": [
         "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=4935",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
         "https://supertaste.tvbs.com.tw/food/362635",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318073/7-eleven-1115-2",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74526678/familymart-1125-1",
@@ -84,10 +88,7 @@
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1123-2",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1121",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1121",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://tw.news.yahoo.com/%E8%B6%8A%E5%96%9D%E8%B6%8A%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-5%E5%85%83%E7%88%BD%E5%96%9D-%E5%A4%A7%E6%8B%BF%E9%90%B5%E7%AC%AC2%E6%9D%AF10%E5%85%83-234352036.html",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74382448/familymart-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74406390/7-eleven-1115",
         "https://news.tvbs.com.tw/life/4054391",
@@ -2706,6 +2707,7 @@
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
         "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5404",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74280865/starbucks-free-coffee-1102",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -2715,7 +2717,6 @@
         "https://tw.news.yahoo.com/%E5%84%AA%E6%83%A0%E5%BF%AB%E6%94%B6-%E8%B6%85%E5%95%86%E5%AF%84%E6%9D%AF%E8%B2%B710%E9%80%8110-%E5%A4%A7%E6%8B%BF%E9%90%B5%E5%8F%AA%E8%A6%8137%E5%85%83-233623282.html",
         "https://ctinews.com/news/items/rbW47EYAnL",
         "https://tw.news.yahoo.com/%E8%B6%8A%E5%96%9D%E8%B6%8A%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-5%E5%85%83%E7%88%BD%E5%96%9D-%E5%A4%A7%E6%8B%BF%E9%90%B5%E7%AC%AC2%E6%9D%AF10%E5%85%83-234352036.html",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1120",
         "https://applealmond.com/posts/329295"
       ],
@@ -3277,7 +3278,7 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "11/11 ~ 12/8 限定燕麥可可瑪奇朵、金盞花膠原蜜香拿鐵溫暖價99元(原價120元)",
       "status": "active",
@@ -3286,16 +3287,18 @@
       "date_text": "11/11 ~ 12/8 ",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -3311,7 +3314,7 @@
         "https://tw.news.yahoo.com/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-001950337.html",
         "https://ctinews.com/news/items/vNWOGd2QWw"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -3619,28 +3622,30 @@
       ]
     },
     {
-      "image_url": "https://cdn2.ettoday.net/images/6221/e6221565.jpg",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "黑糖粉粿冬瓜拿鐵、榛果摩卡高蛋白拿鐵（原價90元）特價59元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2026-11-29",
       "date_text": "即日起至11/29",
       "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -3649,7 +3654,7 @@
         {
           "mechanism": "single_price",
           "price": 90,
-          "text": "拿鐵」「榛果摩卡高蛋白拿鐵」（原價90元"
+          "text": "拿鐵、榛果摩卡高蛋白拿鐵（原價90元"
         }
       ]
     },
@@ -3933,6 +3938,28 @@
       ]
     },
     {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "11月10日黑糖珍珠蕎麥奶茶新上市，11月10日至11月24日蕎麥系列飲品任選第2杯半價",
+      "status": "expired",
+      "start_date": "2026-11-10",
+      "end_date": "2026-11-24",
+      "date_text": "11月10日至11月24日",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
+      ],
+      "published": "2026-11-09T06:15:17Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/62277645-a865-4fb0-bdc6-31d8d9bb840b.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "11月27日至11月29日蕎麥奶茶、黑糖粉粿蕎麥茶第2杯10元",
@@ -3968,47 +3995,6 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/860f16c5-b5e5-47db-a7e3-77b9768647c7.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "7-ELEVEN「奶茶 第2杯10元",
-      "status": "expired",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-25",
-      "date_text": "11/25",
-      "schedule_note": "",
-      "channel_scope": "store",
-      "channel_scope_text": "實體門市",
-      "article_title": "「星巴克買1送1」11/30今天快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116"
-      ],
-      "published": "2026-11-27T08:21:19Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 2,
-          "get": 2,
-          "text": "買2送2"
-        },
-        {
-          "mechanism": "second_cup_discount",
-          "value": 10,
-          "unit": "元",
-          "text": "第2杯10元"
-        }
-      ]
-    },
-    {
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/a6c0a6a4-d894-456e-a267-8244a43d133d.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "7-ELEVEN「奶茶 第2杯10元",
@@ -4023,7 +4009,19 @@
       "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
       "source_urls": [
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126"
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
       ],
       "published": "2026-11-16T02:55:45Z",
       "source": "人工整理／新聞文章自動擷取",
@@ -4094,8 +4092,8 @@
       "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
       "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
       "source_urls": [
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://news.tvbs.com.tw/travel/4056859",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html"
@@ -4185,6 +4183,66 @@
       ]
     },
     {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "11月10日起更推出香草奶蓋或開心果奶蓋搭配指定茶飲任選2杯120元",
+      "status": "expired",
+      "start_date": "2026-11-11",
+      "end_date": "2026-11-13",
+      "date_text": "11月11日至11月13日",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
+      ],
+      "published": "2026-11-09T06:15:17Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "n_cups_fixed_price",
+          "count": 2,
+          "price": 120,
+          "text": "任選2杯120元"
+        }
+      ]
+    },
+    {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/62277645-a865-4fb0-bdc6-31d8d9bb840b.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "7-ELEVEN門市現做茶飲優惠 11月25日至11月27日：真心橙意青2杯130元",
+      "status": "expired",
+      "start_date": "2026-11-25",
+      "end_date": "2026-11-27",
+      "date_text": "11月25日至11月27日",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "7-ELEVEN「奶茶買2送2、第2杯10元」11/25開賣，四季青萱茶拿鐵、蕎麥奶茶優惠一次看！",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126"
+      ],
+      "published": "2026-11-23T08:55:38Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "n_cups_fixed_price",
+          "count": 2,
+          "price": 130,
+          "text": "2杯130元"
+        }
+      ]
+    },
+    {
       "image_url": "https://media.nownews.com/nn_media/thumbnail/2026/11/1795385835515-9d716016e8504ab792755022f0365554-1200x675.webp?unShow=false",
       "store": "7-ELEVEN",
       "offer": "今（23）日APP指定咖啡2杯99元",
@@ -4216,25 +4274,27 @@
       ]
     },
     {
-      "image_url": "https://cdn2.ettoday.net/images/6221/e6221565.jpg",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "包括指定風味拿鐵任選2杯99元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2026-11-29",
       "date_text": "即日起至11/29",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "APP",
+      "channel_scope_text": "app",
       "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
       "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://news.tvbs.com.tw/travel/4056859",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html"
@@ -4248,13 +4308,13 @@
         {
           "mechanism": "single_price",
           "price": 65,
-          "text": "拿鐵」「香草焦糖風味瑪奇朵」（原價65元"
+          "text": "拿鐵、香草焦糖風味瑪奇朵（原價65元"
         },
         {
           "mechanism": "n_cups_fixed_price",
           "count": 2,
           "price": 99,
-          "text": "2杯99元"
+          "text": "任選2杯99元"
         }
       ]
     },
@@ -4426,7 +4486,7 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "大杯精品拿鐵/馥芮白 買2送1",
       "status": "upcoming",
@@ -4435,16 +4495,18 @@
       "date_text": "11/30 ",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
+      "channel_scope_text": "app",
       "article_title": "上班不憂鬱！超商咖啡買2送2 特大拿鐵11杯540元",
       "article_url": "https://ctinews.com/news/items/pRnYgqdPaY",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://ctinews.com/news/items/MyWkM6Glx6",
@@ -4586,7 +4648,7 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/0d39a424-45d5-4863-a4c4-4c2866469da0.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/3b5d1aa0-b674-4c12-9971-5ba043426459.jpg?crop=1.00xw:0.670xh;0,0.233xh&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "7-ELEVEN「奶茶 買2送2",
       "status": "expired",
@@ -4595,18 +4657,19 @@
       "date_text": "11/25",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "APP",
-      "article_title": "全家「咖啡買1送1」11/23起開賣，限時3天美式、拿鐵、白烏龍等5款飲品通通半價優惠！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+      "channel_scope_text": "OPENPOINT",
+      "article_title": "星巴克4款「小熊冷水杯盲盒」11/10開賣，1款「隱藏版」小熊玻璃 TOGO 冷水杯搶先看！",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
       "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126"
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
       ],
-      "published": "2026-11-23T06:26:52Z",
+      "published": "2026-11-10T07:54:36Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -4627,64 +4690,35 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/8caccadd-6a3a-4f22-b562-9ab5418241e7.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "7-ELEVEN「奶茶 買2送2",
-      "status": "expired",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-25",
-      "date_text": "11/25",
-      "schedule_note": "",
-      "channel_scope": "store",
-      "channel_scope_text": "實體門市",
-      "article_title": "「星巴克買1送1」11/16快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116"
-      ],
-      "published": "2026-11-13T02:31:03Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 2,
-          "get": 2,
-          "text": "買2送2"
-        },
-        {
-          "mechanism": "second_cup_discount",
-          "value": 10,
-          "unit": "元",
-          "text": "第2杯10元"
-        }
-      ]
-    },
-    {
-      "image_url": "https://cdn2.ettoday.net/images/6221/e6221565.jpg",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "7-ELEVEN「奶茶 買2送2",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2026-11-29",
       "date_text": "即日起至11/29",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope_text": "app",
+      "article_title": "7-ELEVEN「奶茶買2送2、第2杯10元」11/25開賣，四季青萱茶拿鐵、蕎麥奶茶優惠一次看！",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2",
         "https://news.tvbs.com.tw/travel/4056859",
@@ -4697,7 +4731,7 @@
         "https://www.ettoday.net/news/20261124/3277185.htm",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1123"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-23T08:55:38Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -4918,7 +4952,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "大杯精品美式 買2送2",
       "status": "upcoming",
@@ -4926,23 +4960,37 @@
       "end_date": "2026-11-30",
       "date_text": "11/30 ",
       "schedule_note": "",
-      "channel_scope": "store",
-      "channel_scope_text": "實體門市",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
-        "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
-        "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
-        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
-        "https://ctinews.com/news/items/MyWkM6Glx6"
+        "https://ctinews.com/news/items/MyWkM6Glx6",
+        "https://ctinews.com/news/items/14a1wjP0nk",
+        "https://life.tw/article/%E5%84%AA%E6%83%A0%E5%BF%AB%E6%94%B6-%E8%B6%85%E5%95%86%E5%AF%84%E6%9D%AF%E8%B2%B710%E9%80%8110-%E5%A4%A7%E6%8B%BF%E9%90%B5%E5%8F%AA%E8%A6%8137%E5%85%83-3231737",
+        "https://ctinews.com/news/items/57nGrdKVxk",
+        "https://tw.news.yahoo.com/%E5%84%AA%E6%83%A0%E5%BF%AB%E6%94%B6-%E8%B6%85%E5%95%86%E5%AF%84%E6%9D%AF%E8%B2%B710%E9%80%8110-%E5%A4%A7%E6%8B%BF%E9%90%B5%E5%8F%AA%E8%A6%8137%E5%85%83-233623282.html",
+        "https://ctinews.com/news/items/rbW47EYAnL",
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-3228141",
+        "https://tw.news.yahoo.com/%E8%B6%8A%E5%96%9D%E8%B6%8A%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-5%E5%85%83%E7%88%BD%E5%96%9D-%E5%A4%A7%E6%8B%BF%E9%90%B5%E7%AC%AC2%E6%9D%AF10%E5%85%83-234352036.html",
+        "https://tw.news.yahoo.com/%E9%80%B1%E6%9C%AB%E7%88%BD%E5%96%9D-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B5-%E7%89%B9%E5%83%B929%E5%85%83-%E9%99%90%E6%99%82%E8%B2%B710%E9%80%815-000047306.html",
+        "https://life.tw/article/%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BE%86%E8%A5%B2-%E8%B6%85%E5%95%86%E6%9A%96%E5%BF%83%E5%84%AA%E6%83%A0%E5%92%96%E5%95%A1%E7%AC%AC2%E6%9D%AF8%E6%8A%98-%E7%87%92%E4%BB%99%E8%8D%89%E8%B2%B71%E9%80%811-3226453",
+        "https://life.tw/article/%E9%9B%9911%E5%9B%A4%E8%B5%B7%E4%BE%86-%E8%B6%85%E5%95%86%E5%AF%84%E6%9D%AF%E8%B2%B711%E9%80%8111-%E5%92%96%E5%95%A1%E5%8A%A010%E5%85%83%E5%A4%9A1%E6%9D%AF-3213207",
+        "https://tw.news.yahoo.com/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-001950337.html",
+        "https://ctinews.com/news/items/vNWOGd2QWw",
+        "https://tw.news.yahoo.com/%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BE%86%E8%A5%B2-%E8%B6%85%E5%95%86%E6%9A%96%E5%BF%83%E5%84%AA%E6%83%A0%E5%92%96%E5%95%A1%E7%AC%AC2%E6%9D%AF8%E6%8A%98-%E7%87%92%E4%BB%99%E8%8D%89%E8%B2%B71%E9%80%811-235421020.html",
+        "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-3224788",
+        "https://ctinews.com/news/items/qXWQ6D9RaR",
+        "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
+        "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -4971,31 +5019,23 @@
       "end_date": "2026-11-30",
       "date_text": "11/30 ",
       "schedule_note": "",
-      "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "限時優惠！超商拿鐵買10送10 咖啡+10元多一杯",
-      "article_url": "https://ctinews.com/news/items/MyWkM6Glx6",
+      "channel_scope": "store",
+      "channel_scope_text": "實體門市",
+      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
+      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
       "source_urls": [
-        "https://ctinews.com/news/items/MyWkM6Glx6",
-        "https://ctinews.com/news/items/14a1wjP0nk",
-        "https://life.tw/article/%E5%84%AA%E6%83%A0%E5%BF%AB%E6%94%B6-%E8%B6%85%E5%95%86%E5%AF%84%E6%9D%AF%E8%B2%B710%E9%80%8110-%E5%A4%A7%E6%8B%BF%E9%90%B5%E5%8F%AA%E8%A6%8137%E5%85%83-3231737",
-        "https://ctinews.com/news/items/57nGrdKVxk",
-        "https://tw.news.yahoo.com/%E5%84%AA%E6%83%A0%E5%BF%AB%E6%94%B6-%E8%B6%85%E5%95%86%E5%AF%84%E6%9D%AF%E8%B2%B710%E9%80%8110-%E5%A4%A7%E6%8B%BF%E9%90%B5%E5%8F%AA%E8%A6%8137%E5%85%83-233623282.html",
-        "https://ctinews.com/news/items/rbW47EYAnL",
-        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-3228141",
-        "https://tw.news.yahoo.com/%E8%B6%8A%E5%96%9D%E8%B6%8A%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-5%E5%85%83%E7%88%BD%E5%96%9D-%E5%A4%A7%E6%8B%BF%E9%90%B5%E7%AC%AC2%E6%9D%AF10%E5%85%83-234352036.html",
-        "https://tw.news.yahoo.com/%E9%80%B1%E6%9C%AB%E7%88%BD%E5%96%9D-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B5-%E7%89%B9%E5%83%B929%E5%85%83-%E9%99%90%E6%99%82%E8%B2%B710%E9%80%815-000047306.html",
-        "https://life.tw/article/%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BE%86%E8%A5%B2-%E8%B6%85%E5%95%86%E6%9A%96%E5%BF%83%E5%84%AA%E6%83%A0%E5%92%96%E5%95%A1%E7%AC%AC2%E6%9D%AF8%E6%8A%98-%E7%87%92%E4%BB%99%E8%8D%89%E8%B2%B71%E9%80%811-3226453",
-        "https://life.tw/article/%E9%9B%9911%E5%9B%A4%E8%B5%B7%E4%BE%86-%E8%B6%85%E5%95%86%E5%AF%84%E6%9D%AF%E8%B2%B711%E9%80%8111-%E5%92%96%E5%95%A1%E5%8A%A010%E5%85%83%E5%A4%9A1%E6%9D%AF-3213207",
-        "https://tw.news.yahoo.com/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-001950337.html",
-        "https://ctinews.com/news/items/vNWOGd2QWw",
-        "https://tw.news.yahoo.com/%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BE%86%E8%A5%B2-%E8%B6%85%E5%95%86%E6%9A%96%E5%BF%83%E5%84%AA%E6%83%A0%E5%92%96%E5%95%A1%E7%AC%AC2%E6%9D%AF8%E6%8A%98-%E7%87%92%E4%BB%99%E8%8D%89%E8%B2%B71%E9%80%811-235421020.html",
-        "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-3224788",
-        "https://ctinews.com/news/items/qXWQ6D9RaR",
-        "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
-        "https://ctinews.com/news/items/pRnYgqdPaY"
+        "https://ctinews.com/news/items/JmxN2Jwmx8",
+        "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
+        "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
+        "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
+        "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
+        "https://ctinews.com/news/items/MyWkM6Glx6"
       ],
-      "published": "2026-11-25T08:06:21+08:00",
+      "published": "2026-11-28T07:39:23+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -5114,6 +5154,66 @@
           "buy": 2,
           "get": 1,
           "text": "買2送1"
+        }
+      ]
+    },
+    {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "琥珀小葉紅茶買2送2",
+      "status": "expired",
+      "start_date": "2026-11-13",
+      "end_date": "2026-11-15",
+      "date_text": "11月13日至11月15日",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
+      ],
+      "published": "2026-11-09T06:15:17Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 2,
+          "get": 2,
+          "text": "買2送2"
+        }
+      ]
+    },
+    {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "輕焙烏龍/茶王烏龍買2送2",
+      "status": "expired",
+      "start_date": "2026-11-20",
+      "end_date": "2026-11-22",
+      "date_text": "11月20日到11月22日",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
+      ],
+      "published": "2026-11-09T06:15:17Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 2,
+          "get": 2,
+          "text": "買2送2"
         }
       ]
     },
@@ -5242,7 +5342,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "大杯拿鐵7杯組310元",
       "status": "active",
@@ -5251,16 +5351,18 @@
       "date_text": "10/15~11/30 ",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -5284,7 +5386,7 @@
         "https://life.tw/article/%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E5%85%A8%E5%93%81%E9%A0%85%E7%AC%AC2%E6%9D%AF8%E6%8A%98-%E7%89%B9%E5%A4%A7%E6%9D%AF%E8%B2%B71%E9%80%811%E5%89%A9%E4%BB%8A%E5%A4%A9-3216397",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -5298,7 +5400,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "大杯美式 7杯組255元",
       "status": "active",
@@ -5307,16 +5409,18 @@
       "date_text": "即日起至12月8日",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
+      "channel_scope_text": "app",
       "article_title": "要喝要快！超商大杯咖啡「只要5元」 還有寄杯優惠",
       "article_url": "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-3224788",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -5354,7 +5458,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "黑糖珍珠撞奶、珍珠奶茶7杯組315元",
       "status": "active",
@@ -5363,16 +5467,18 @@
       "date_text": "10/15~11/30 ",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -5396,7 +5502,29 @@
         "https://life.tw/article/%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E5%85%A8%E5%93%81%E9%A0%85%E7%AC%AC2%E6%9D%AF8%E6%8A%98-%E7%89%B9%E5%A4%A7%E6%9D%AF%E8%B2%B71%E9%80%811%E5%89%A9%E4%BB%8A%E5%A4%A9-3216397",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/3b5d1aa0-b674-4c12-9971-5ba043426459.jpg?crop=1.00xw:0.670xh;0,0.233xh&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "7-11「13款咖啡、茶飲優惠」11/13起快閃9天開賣，11杯組合優惠最高省280元",
+      "status": "expired",
+      "start_date": "2026-11-13",
+      "end_date": "2026-11-13",
+      "date_text": "11/13",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "星巴克4款「小熊冷水杯盲盒」11/10開賣，1款「隱藏版」小熊玻璃 TOGO 冷水杯搶先看！",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115"
+      ],
+      "published": "2026-11-10T07:54:36Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -5506,28 +5634,6 @@
           "text": "任選11杯711元"
         }
       ]
-    },
-    {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1779147664-8eHld3y.jpg",
-      "store": "7-ELEVEN",
-      "offer": "或特大濃萃美式/拿鐵任選11杯",
-      "status": "expired",
-      "start_date": "2026-11-22",
-      "end_date": "2026-11-22",
-      "date_text": "11月22日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
-      "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
-      "source_urls": [
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182"
-      ],
-      "published": "2026-11-27T07:37:29+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": ""
     },
     {
       "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
@@ -5886,6 +5992,55 @@
       ]
     },
     {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/a6c0a6a4-d894-456e-a267-8244a43d133d.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "7-11「咖啡買7送7」優惠12/1開賣，限時3天快閃，美式、拿鐵、馥芮白、燕麥拿鐵4款咖啡囤起來！",
+      "status": "upcoming",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "date_text": "12/1",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "OPENPOINT",
+      "article_title": "7-ELEVEN「12款咖啡、茶飲優惠」11/22開賣，美式、拿鐵任選14杯520元！",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318073/7-eleven-1115-2",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74526678/familymart-1125-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472188/hi-life-milktea-1119",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74448925/familymart-superjunior-1121",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74372109/7-eleven-1118-3",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2"
+      ],
+      "published": "2026-11-16T02:55:45Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 7,
+          "get": 7,
+          "text": "買7送7"
+        }
+      ]
+    },
+    {
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/860f16c5-b5e5-47db-a7e3-77b9768647c7.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "7-11「咖啡買7送7」優惠12/1開賣，限時3天快閃，美式、拿鐵、馥芮白、燕麥拿鐵4款咖啡囤起來！",
@@ -5928,52 +6083,6 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/a6c0a6a4-d894-456e-a267-8244a43d133d.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "7-11「咖啡買7送7」優惠12/1開賣，限時3天快閃，美式、拿鐵、馥芮白、燕麥拿鐵4款咖啡囤起來！",
-      "status": "upcoming",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "date_text": "12/1",
-      "schedule_note": "",
-      "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "7-ELEVEN「12款咖啡、茶飲優惠」11/22開賣，美式、拿鐵任選14杯520元！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318073/7-eleven-1115-2",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74526678/familymart-1125-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472188/hi-life-milktea-1119",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74448925/familymart-superjunior-1121",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74372109/7-eleven-1118-3",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2"
-      ],
-      "published": "2026-11-16T02:55:45Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 7,
-          "get": 7,
-          "text": "買7送7"
-        }
-      ]
-    },
-    {
       "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/07/1751679346728-52ac58f7c150473f925f63fc0edd8ded-1200x800.webp?unShow=false",
       "store": "7-ELEVEN",
       "offer": "7-11「每月一號」精品咖啡買7送7來了",
@@ -5984,7 +6093,7 @@
       "schedule_note": "",
       "channel_scope": "unknown",
       "channel_scope_text": "",
-      "article_title": "本周咖啡優惠！7-11「買7送7」來了 全家拿鐵第2杯10元：可寄杯",
+      "article_title": "本周咖啡優惠！7-11特大杯30元可寄杯 全家美式、拿鐵第2杯10元",
       "article_url": "https://www.nownews.com/news/6896585",
       "source_urls": [
         "https://www.nownews.com/news/6896585"
@@ -6004,7 +6113,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "11/22~11/30，指定品項520元/組，包括大杯拿鐵/美式任選14杯、特大濃萃美式/拿鐵任選11杯、大杯厚乳拿鐵12杯、冰淇淋紅茶12杯，每會員限購四組，要買要快",
       "status": "active",
@@ -6012,17 +6121,19 @@
       "end_date": "2026-11-30",
       "date_text": "11/22~11/30",
       "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -6033,29 +6144,7 @@
         "https://ctinews.com/news/items/rbW47EYAnL",
         "https://tw.news.yahoo.com/%E8%B6%8A%E5%96%9D%E8%B6%8A%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-5%E5%85%83%E7%88%BD%E5%96%9D-%E5%A4%A7%E6%8B%BF%E9%90%B5%E7%AC%AC2%E6%9D%AF10%E5%85%83-234352036.html"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": ""
-    },
-    {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1779147664-8eHld3y.jpg",
-      "store": "7-ELEVEN",
-      "offer": "11月22日至30日，指定品項享組合優惠，例如大杯拿鐵/美式任選14杯",
-      "status": "expired",
-      "start_date": "2026-11-22",
-      "end_date": "2026-11-22",
-      "date_text": "11月22日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
-      "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
-      "source_urls": [
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182"
-      ],
-      "published": "2026-11-27T07:37:29+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -6147,22 +6236,23 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/69b1deed-cfb2-487f-b54b-61899fa9f0ff.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
-      "offer": "7-ELEVEN「12款咖啡、茶飲優惠」11/22開賣，美式、拿鐵任選14杯520元！",
-      "status": "expired",
-      "start_date": "2026-11-22",
-      "end_date": "2026-11-22",
-      "date_text": "11/22",
+      "offer": "7-11超商則推出黑五購物節優惠，大杯拿鐵/美式任選14杯、特大濃萃美式/拿鐵任選11杯、大杯厚乳拿鐵12杯520元/組，每會員限購四組，要買要快",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "7-11「咖啡買7送7」優惠12/1開賣，限時3天快閃，美式、拿鐵、馥芮白、燕麥拿鐵4款咖啡囤起來！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126"
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6"
       ],
-      "published": "2026-11-26T07:31:04Z",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -6170,9 +6260,9 @@
       "promotion_mechanisms": [
         {
           "mechanism": "n_cups_fixed_price",
-          "count": 14,
+          "count": 12,
           "price": 520,
-          "text": "任選14杯520元"
+          "text": "12杯520元"
         }
       ]
     },
@@ -6197,47 +6287,6 @@
       "needs_check": true,
       "category": "coffee",
       "details": ""
-    },
-    {
-      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
-      "store": "7-ELEVEN",
-      "offer": "APP行動隨時取大杯美式或拿鐵 14杯520元",
-      "status": "active",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-30",
-      "date_text": "即日起至11月30日",
-      "schedule_note": "星期五",
-      "channel_scope": "app",
-      "channel_scope_text": "APP",
-      "article_title": "咖啡寄杯買11送11！4大超商感恩節優惠，全家10元咖啡、7-11珍珠撞奶37元都要寄杯喝",
-      "article_url": "https://www.walkerland.com.tw/subject/view/425804",
-      "source_urls": [
-        "https://www.walkerland.com.tw/subject/view/425804",
-        "https://www.ettoday.net/news/20261127/3278907.htm",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
-        "https://news.tvbs.com.tw/travel/4056859"
-      ],
-      "published": "2026-11-28T06:30:00+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "single_price",
-          "price": 520,
-          "text": "大杯美式」或「大杯拿鐵」14杯組合價只要520元"
-        },
-        {
-          "mechanism": "single_price",
-          "price": 37,
-          "text": "單杯僅需37元"
-        }
-      ]
     },
     {
       "image_url": "https://attach.setn.com/newsimages/2026/08/11/5665585-PH.jpg",
@@ -6305,26 +6354,42 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1779147664-8eHld3y.jpg",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
-      "offer": "例如大杯拿鐵或美式任選14杯",
-      "status": "expired",
-      "start_date": "2026-11-22",
-      "end_date": "2026-11-22",
-      "date_text": "11月22日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
-      "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
+      "offer": "另有大杯拿鐵/美式任選14杯520元的組合優惠",
+      "status": "active",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_text": "即日起至11月29日",
+      "schedule_note": "星期五",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182"
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://www.walkerland.com.tw/subject/view/425804",
+        "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://news.tvbs.com.tw/travel/4056859"
       ],
-      "published": "2026-11-27T07:37:29+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
-      "details": ""
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "n_cups_fixed_price",
+          "count": 14,
+          "price": 520,
+          "text": "任選14杯520元"
+        }
+      ]
     },
     {
       "image_url": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a21c00d1037163afc4d36c51a6df73.png",
@@ -6437,18 +6502,22 @@
       "article_url": "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E7%87%92%E4%BB%99%E8%8D%89%E8%B2%B71%E9%80%811-%E5%92%96%E5%95%A110%E5%85%83-%E9%BB%91%E4%BA%94%E5%84%AA%E6%83%A0%E5%BF%AB%E6%90%B6-001500530.html",
       "source_urls": [
         "https://www.walkerland.com.tw/subject/view/425804",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318073/7-eleven-1115-2",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74526678/familymart-1125-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74448925/familymart-superjunior-1121",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74280865/starbucks-free-coffee-1102",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383366/kebuke-beams-design-1126",
@@ -6456,15 +6525,12 @@
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74308262/starbucks-xmas-1117",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74372109/7-eleven-1118-3",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74291243/7-11-miffy-1106",
         "https://www.nownews.com/news/6894651",
         "https://www.ettoday.net/news/20261123/3276854.htm",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472477/costco-blackfriday-1123",
         "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E7%87%92%E4%BB%99%E8%8D%89%E8%B2%B71%E9%80%811-%E5%92%96%E5%95%A110%E5%85%83-%E9%BB%91%E4%BA%94%E5%84%AA%E6%83%A0%E5%BF%AB%E6%90%B6-001500530.html",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1121",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74434865/family-mart-1120",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74382448/familymart-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74406390/7-eleven-1115"
@@ -7075,7 +7141,7 @@
       "schedule_note": "",
       "channel_scope": "unknown",
       "channel_scope_text": "",
-      "article_title": "本周咖啡優惠！7-11「買7送7」來了 全家拿鐵第2杯10元：可寄杯",
+      "article_title": "本周咖啡優惠！7-11特大杯30元可寄杯 全家美式、拿鐵第2杯10元",
       "article_url": "https://www.nownews.com/news/6896585",
       "source_urls": [
         "https://www.nownews.com/news/6896585"
@@ -7297,6 +7363,28 @@
       "details": ""
     },
     {
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
+      "store": "7-ELEVEN",
+      "offer": "7-11超商推出黑五購物節優惠，多款咖啡飲品組合價吸引消費者",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+      "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987"
+      ],
+      "published": "2026-11-29T07:54:04+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
       "image_url": "https://cdn2.ettoday.net/images/8622/e8622559.jpg",
       "store": "7-ELEVEN",
       "offer": "7-ELEVEN周一限定「快樂咖啡日」",
@@ -7452,7 +7540,7 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "7-ELEVEN",
       "offer": "CITY CAFE濃抹茶拿鐵 ＋ 一份Espresso只要 +15 元",
       "status": "active",
@@ -7461,23 +7549,25 @@
       "date_text": "11/22~11/30",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
         "https://ctinews.com/news/items/MyWkM6Glx6",
         "https://ctinews.com/news/items/14a1wjP0nk"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -7555,35 +7645,6 @@
       "needs_check": true,
       "category": "coffee",
       "details": ""
-    },
-    {
-      "image_url": "https://cdn2.ettoday.net/images/9020/e9020562.jpg",
-      "store": "7-ELEVEN",
-      "offer": "不鏽鋼保溫瓶搭配大杯美式899元",
-      "status": "expired",
-      "start_date": "2026-11-20",
-      "end_date": "2026-11-24",
-      "date_text": "11月20日至11月24日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "7-11推大耳狗、史努比聖誕水晶球 咖啡聯名Kitty可加購公仔",
-      "article_url": "https://www.ettoday.net/news/20261118/3274240.htm",
-      "source_urls": [
-        "https://www.ettoday.net/news/20261118/3274240.htm"
-      ],
-      "published": "2026-11-18T13:47:00+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "single_price",
-          "price": 899,
-          "text": "大杯美式899元"
-        }
-      ]
     },
     {
       "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795071999678-c3cf54e549324a88a721aa908c772fc9-850x446.webp",
@@ -7895,35 +7956,6 @@
       "details": ""
     },
     {
-      "image_url": "https://cdn2.ettoday.net/images/9020/e9020562.jpg",
-      "store": "7-ELEVEN",
-      "offer": "肩背包搭配大杯美式659元",
-      "status": "expired",
-      "start_date": "2026-11-20",
-      "end_date": "2026-11-24",
-      "date_text": "11月20日至11月24日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "7-11推大耳狗、史努比聖誕水晶球 咖啡聯名Kitty可加購公仔",
-      "article_url": "https://www.ettoday.net/news/20261118/3274240.htm",
-      "source_urls": [
-        "https://www.ettoday.net/news/20261118/3274240.htm"
-      ],
-      "published": "2026-11-18T13:47:00+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "single_price",
-          "price": 659,
-          "text": "大杯美式659元"
-        }
-      ]
-    },
-    {
       "image_url": "https://attach.setn.com/newsimages/2026/02/06/5445575-PH.jpg",
       "store": "7-ELEVEN",
       "offer": "蓋滿4個章可免費兌換79元指定品項果昔乙杯",
@@ -8019,35 +8051,6 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1705551890-XWz0hV8.jpg",
-      "store": "全家",
-      "offer": "11/23-11/25酷繽沙經典黑炫(咖啡/牛奶任選)單杯特價49元",
-      "status": "expired",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-25",
-      "date_text": "11/23-11/25",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "感恩節優惠！星巴克祭買1送1 超商大杯拿鐵14杯520元",
-      "article_url": "https://ctinews.com/news/items/JpnqM6w1nM",
-      "source_urls": [
-        "https://ctinews.com/news/items/JpnqM6w1nM"
-      ],
-      "published": "2026-11-26T07:58:53+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "single_price",
-          "price": 49,
-          "text": "單杯特價49元"
-        }
-      ]
-    },
-    {
       "image_url": "https://cdn2.ettoday.net/images/8622/e8622559.jpg",
       "store": "全家",
       "offer": "2顆茶葉蛋加小杯熱美式39元",
@@ -8136,35 +8139,6 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1705551890-XWz0hV8.jpg",
-      "store": "全家",
-      "offer": "Let’s Café冰磚拿鐵單杯特價49元",
-      "status": "expired",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-25",
-      "date_text": "11/23-11/25",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "感恩節優惠！星巴克祭買1送1 超商大杯拿鐵14杯520元",
-      "article_url": "https://ctinews.com/news/items/JpnqM6w1nM",
-      "source_urls": [
-        "https://ctinews.com/news/items/JpnqM6w1nM"
-      ],
-      "published": "2026-11-26T07:58:53+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "single_price",
-          "price": 49,
-          "text": "拿鐵單杯特價49元"
-        }
-      ]
-    },
-    {
       "image_url": "https://cdn2.ettoday.net/images/9030/e9030244.jpg",
       "store": "全家",
       "offer": "「全家」Let's Café單品咖啡「巴西黃水晶」全新升級，11月25日至12月8日大杯單品美式59元（原價100元）、單品拿鐵69元（原價110元）",
@@ -8224,35 +8198,6 @@
           "mechanism": "single_price",
           "price": 39,
           "text": "特大杯美式、拿鐵單杯只要39元"
-        }
-      ]
-    },
-    {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753985965026-e02c88c927514061b429e818283b78a0-1200x900.webp?unShow=false",
-      "store": "全家",
-      "offer": "全家11月28日當天，門市特大美式、拿鐵都特價39元，且單杯就優惠",
-      "status": "expired",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_text": "11月28日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "投票日咖啡優惠！全家特大拿鐵39元、一杯就特價 7-11寄杯買7送7",
-      "article_url": "https://www.nownews.com/news/6895984",
-      "source_urls": [
-        "https://www.nownews.com/news/6895984"
-      ],
-      "published": "2026-11-27T10:43:40+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "single_price",
-          "price": 39,
-          "text": "美式、拿鐵都特價39元"
         }
       ]
     },
@@ -8452,6 +8397,40 @@
           "mechanism": "single_price",
           "price": 69,
           "text": "拿鐵69元"
+        }
+      ]
+    },
+    {
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
+      "store": "全家",
+      "offer": "另外，11月25日至12月8日，大杯單品美式特價59元、拿鐵特價69元",
+      "status": "active",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-08",
+      "date_text": "11月25日至12月8日",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "隨買跨店取",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+      "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987"
+      ],
+      "published": "2026-11-29T07:54:04+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "single_price",
+          "price": 59,
+          "text": "大杯單品美式特價59元"
+        },
+        {
+          "mechanism": "single_price",
+          "price": 69,
+          "text": "拿鐵特價69元"
         }
       ]
     },
@@ -8692,7 +8671,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "全家",
       "offer": "隨買跨店取11/26-11/29，經典美式/經典拿鐵(中杯，冷熱不限)、仙女紅茶、65元系列(咖啡/牛奶)，同品項/同系列199元",
       "status": "active",
@@ -8702,17 +8681,19 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "隨買跨店取",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -8927,37 +8908,6 @@
       "details": ""
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/0d39a424-45d5-4863-a4c4-4c2866469da0.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "全家",
-      "offer": "11/23-11/25 Let’s Café單品美式/拿鐵同品項、Let's Tea鮮露紅茶/白烏龍茶任選大杯：熱飲/特大杯：冷飲，酷繽果系列任選口味不限，同系列買1送1",
-      "status": "expired",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-25",
-      "date_text": "11/23–11/25",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "感恩節優惠！星巴克祭買1送1 超商大杯拿鐵14杯520元",
-      "article_url": "https://ctinews.com/news/items/JpnqM6w1nM",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://ctinews.com/news/items/JpnqM6w1nM"
-      ],
-      "published": "2026-11-26T07:58:53+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 1,
-          "get": 1,
-          "text": "買一送一"
-        }
-      ]
-    },
-    {
       "image_url": "https://media.nownews.com/nn_media/thumbnail/2023/08/1691656682452-4ab4cc5bc89b4581b3dc435a0822fa58-1200x830.webp?unShow=false",
       "store": "全家",
       "offer": "7-11買一送一限今天 全家拿鐵 第2杯10元",
@@ -9059,37 +9009,6 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/a6c0a6a4-d894-456e-a267-8244a43d133d.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "全家",
-      "offer": "全家「咖啡買1送1」11/23起開賣，限時3天美式、拿鐵、白烏龍等5款飲品通通半價優惠！",
-      "status": "expired",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-23",
-      "date_text": "11/23",
-      "schedule_note": "",
-      "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "7-ELEVEN「12款咖啡、茶飲優惠」11/22開賣，美式、拿鐵任選14杯520元！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126"
-      ],
-      "published": "2026-11-16T02:55:45Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 1,
-          "get": 1,
-          "text": "買1送1"
-        }
-      ]
-    },
-    {
       "image_url": "https://cdn2.ettoday.net/images/8932/e8932134.jpg",
       "store": "全家",
       "offer": "全家「連續5天5好康」11月27日至12月1日推出，同商品「買1送1」的品項有：雪碧600ml、UCC艾洛瑪紅茶咖啡、百吉巧克力脆皮大雪糕、杜老爺淇淋巧酥甜筒",
@@ -9157,18 +9076,27 @@
       "end_date": "2026-11-23",
       "date_text": "11/23",
       "schedule_note": "",
-      "channel_scope": "store",
-      "channel_scope_text": "實體門市",
+      "channel_scope": "app",
+      "channel_scope_text": "OPENPOINT",
       "article_title": "全家「咖啡買1送1」11/23起開賣，限時3天美式、拿鐵、白烏龍等5款飲品通通半價優惠！",
       "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
       "source_urls": [
         "https://www.nownews.com/news/6895577",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116"
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
       ],
       "published": "2026-11-23T06:26:52Z",
       "source": "人工整理／新聞文章自動擷取",
@@ -9252,6 +9180,36 @@
           "buy": 1,
           "get": 1,
           "text": "買1送1"
+        }
+      ]
+    },
+    {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/0d39a424-45d5-4863-a4c4-4c2866469da0.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "全家",
+      "offer": "酷繽果任選買一送一",
+      "status": "expired",
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-25",
+      "date_text": "11/23–11/25",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "全家「咖啡買1送1」11/23起開賣，限時3天美式、拿鐵、白烏龍等5款飲品通通半價優惠！",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126"
+      ],
+      "published": "2026-11-23T06:26:52Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "related",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 1,
+          "get": 1,
+          "text": "買一送一"
         }
       ]
     },
@@ -9345,7 +9303,7 @@
       "channel_scope_text": "APP"
     },
     {
-      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/07/1751679346728-52ac58f7c150473f925f63fc0edd8ded-1200x800.webp?unShow=false",
       "store": "全家",
       "offer": "11月25日上午10點起，透過APP隨買跨店取購買「大杯單品美式」與「特濃系列」享第2杯10元",
       "status": "expired",
@@ -9358,6 +9316,7 @@
       "article_title": "咖啡寄杯買11送11！4大超商感恩節優惠，全家10元咖啡、7-11珍珠撞奶37元都要寄杯喝",
       "article_url": "https://www.walkerland.com.tw/subject/view/425804",
       "source_urls": [
+        "https://www.nownews.com/news/6896585",
         "https://www.walkerland.com.tw/subject/view/425804"
       ],
       "published": "2026-11-28T06:30:00+08:00",
@@ -9375,20 +9334,22 @@
       ]
     },
     {
-      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "全家",
       "offer": "11月27日至12月1日門市緊接著祭出「大杯特濃美式」與「特大杯柳丁橙柚綠」第2杯10元",
       "status": "active",
       "start_date": "2026-11-27",
       "end_date": "2026-12-01",
-      "date_text": "11月27日至12月1日",
+      "date_text": "11/27－12/01",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "APP",
+      "channel_scope_text": "app",
       "article_title": "咖啡寄杯買11送11！4大超商感恩節優惠，全家10元咖啡、7-11珍珠撞奶37元都要寄杯喝",
       "article_url": "https://www.walkerland.com.tw/subject/view/425804",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
         "https://www.walkerland.com.tw/subject/view/425804",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
@@ -9431,7 +9392,7 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "全家",
       "offer": "Let’s tea 全品項第二杯8折",
       "status": "active",
@@ -9441,15 +9402,17 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "隨買跨店取",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -9473,7 +9436,7 @@
         "https://life.tw/article/%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E5%85%A8%E5%93%81%E9%A0%85%E7%AC%AC2%E6%9D%AF8%E6%8A%98-%E7%89%B9%E5%A4%A7%E6%9D%AF%E8%B2%B71%E9%80%811%E5%89%A9%E4%BB%8A%E5%A4%A9-3216397",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -9758,19 +9721,21 @@
       ]
     },
     {
-      "image_url": "https://cdn2.ettoday.net/images/6221/e6221565.jpg",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "全家",
       "offer": "精品香椰厚拿鐵第2杯10元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2026-11-29",
       "date_text": "即日起至11/29",
       "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
       "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
       "article_url": "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
@@ -9785,7 +9750,7 @@
         {
           "mechanism": "single_price",
           "price": 110,
-          "text": "拿鐵」（原價110元"
+          "text": "拿鐵（原價110元"
         },
         {
           "mechanism": "second_cup_discount",
@@ -9796,7 +9761,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "全家",
       "offer": "酷繽果全品項任選 第2杯8折",
       "status": "active",
@@ -9809,12 +9774,14 @@
       "article_title": "超商周一咖啡優惠懶人包 全家、萊爾富「買1送1」",
       "article_url": "https://www.ettoday.net/news/20261123/3276854.htm",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -9933,7 +9900,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "全家",
       "offer": "11/25-12/8，大杯單品美式59元/拿鐵69元，11/25-12/22店舖購買Let’s Café現調飲品任2杯+59元，即可獲得咖啡轉角店積木(限量5萬個)",
       "status": "active",
@@ -9943,19 +9910,21 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "隨買跨店取",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -10060,36 +10029,6 @@
           "count": 2,
           "price": 75,
           "text": "任選2杯75元"
-        }
-      ]
-    },
-    {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1705551890-XWz0hV8.jpg",
-      "store": "全家",
-      "offer": "Let's Tea四季春青茶2杯49元",
-      "status": "expired",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-25",
-      "date_text": "11/23-11/25",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "感恩節優惠！星巴克祭買1送1 超商大杯拿鐵14杯520元",
-      "article_url": "https://ctinews.com/news/items/JpnqM6w1nM",
-      "source_urls": [
-        "https://ctinews.com/news/items/JpnqM6w1nM"
-      ],
-      "published": "2026-11-26T07:58:53+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "n_cups_fixed_price",
-          "count": 2,
-          "price": 49,
-          "text": "2杯49元"
         }
       ]
     },
@@ -10623,6 +10562,36 @@
       ]
     },
     {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2fdb3d03-fd7c-42a7-a1cd-66d64e458618.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "全家",
+      "offer": "霜淇淋「 買2送2",
+      "status": "expired",
+      "start_date": "2026-11-05",
+      "end_date": "2026-11-05",
+      "date_text": "11/5",
+      "schedule_note": "",
+      "channel_scope": "store",
+      "channel_scope_text": "全台門市",
+      "article_title": "星巴克「太妃核果風味那堤」11/3重磅回歸開賣，「太妃核果風味冷萃咖啡」同步限時登場！",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1"
+      ],
+      "published": "2026-11-03T06:25:56Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "related",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 2,
+          "get": 2,
+          "text": "買2送2"
+        }
+      ]
+    },
+    {
       "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
       "store": "全家",
       "offer": "大杯拿鐵 7杯組310元",
@@ -10820,7 +10789,7 @@
       ]
     },
     {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2026/11/1795765775414-89d94c870af541adba0ab3918796abdb-1200x900.webp?unShow=false",
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753986052764-295a3d21072a42398c0c9d627175ffc5-1200x900.webp?unShow=false",
       "store": "全家",
       "offer": "全家特大拿鐵39元、一杯就特價 7-11寄杯買7送7",
       "status": "verify",
@@ -10830,13 +10799,13 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "大全聯投票日撒優惠！高麗菜65元、青江菜39元 羊肉爐特價209元",
-      "article_url": "https://www.nownews.com/news/6896100",
+      "article_title": "投票日超商拿鐵29元！7-11寄杯拿鐵買7送7 全家「大杯美式28元」",
+      "article_url": "https://www.nownews.com/news/6896165",
       "source_urls": [
-        "https://www.nownews.com/news/6896100",
-        "https://www.nownews.com/news/6896165"
+        "https://www.nownews.com/news/6896165",
+        "https://www.nownews.com/news/6896100"
       ],
-      "published": "2026-11-27T15:59:00+08:00",
+      "published": "2026-11-28T06:24:18+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -10987,7 +10956,7 @@
       "channel_scope_text": ""
     },
     {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753985965026-e02c88c927514061b429e818283b78a0-1200x900.webp?unShow=false",
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753986052764-295a3d21072a42398c0c9d627175ffc5-1200x900.webp?unShow=false",
       "store": "全家",
       "offer": "特大拿鐵39元、10元多一杯 7-11咖啡買12送12",
       "status": "verify",
@@ -10996,14 +10965,14 @@
       "date_text": "活動日期尚待確認",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "app",
-      "article_title": "投票日咖啡優惠！全家特大拿鐵39元、一杯就特價 7-11寄杯買7送7",
-      "article_url": "https://www.nownews.com/news/6895984",
+      "channel_scope_text": "行動隨時取",
+      "article_title": "投票日超商拿鐵29元！7-11寄杯拿鐵買7送7 全家「大杯美式28元」",
+      "article_url": "https://www.nownews.com/news/6896165",
       "source_urls": [
-        "https://www.nownews.com/news/6895984",
-        "https://www.nownews.com/news/6896165"
+        "https://www.nownews.com/news/6896165",
+        "https://www.nownews.com/news/6895984"
       ],
-      "published": "2026-11-27T10:43:40+08:00",
+      "published": "2026-11-28T06:24:18+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -11198,7 +11167,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "全家",
       "offer": "11/25-12/8三麗鷗聖誕提袋店舖購買Let’s Café·Let's Tea·Fami!ce·酷繽沙/球/果任2件免費獲得1個(共2款不挑款/每款限量5萬個，送完為止)",
       "status": "active",
@@ -11208,25 +11177,56 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "隨買跨店取",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
         "https://ctinews.com/news/items/MyWkM6Glx6"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
       "details": ""
+    },
+    {
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
+      "store": "全家",
+      "offer": "11月26日至11月29日，隨買跨店取提供經典美式/經典拿鐵(中杯)等同品項/同系列199元的組合",
+      "status": "active",
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-29",
+      "date_text": "11月26日至11月29日",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "隨買跨店取",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+      "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987"
+      ],
+      "published": "2026-11-29T07:54:04+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "single_price",
+          "price": 199,
+          "text": "美式/經典拿鐵(中杯)等同品項/同系列199元"
+        }
+      ]
     },
     {
       "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
@@ -11568,6 +11568,35 @@
       "details": ""
     },
     {
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
+      "store": "全家",
+      "offer": "此外，全家於11月26日至11月29日期間，隨買跨店取提供經典美式/經典拿鐵(中杯)等同品項/同系列199元的組合",
+      "status": "active",
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-29",
+      "date_text": "11月26日至11月29日",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "隨買跨店取",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+      "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987"
+      ],
+      "published": "2026-11-29T07:54:04+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "single_price",
+          "price": 199,
+          "text": "美式/經典拿鐵(中杯)等同品項/同系列199元"
+        }
+      ]
+    },
+    {
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/83348cbc-a447-4f06-88fd-c4d61ab2b159.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "全家",
       "offer": "活動期間至門市現場購買指定新品即可使用：購買「極上焙茶烏龍奶」享「免費升級歐蕾」",
@@ -11591,7 +11620,7 @@
       "details": ""
     },
     {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753985965026-e02c88c927514061b429e818283b78a0-1200x900.webp?unShow=false",
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753986052764-295a3d21072a42398c0c9d627175ffc5-1200x900.webp?unShow=false",
       "store": "全家",
       "offer": "準時開跑，咖啡只要29元",
       "status": "verify",
@@ -11601,13 +11630,13 @@
       "schedule_note": "Happy Hour",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "投票日咖啡優惠！全家特大拿鐵39元、一杯就特價 7-11寄杯買7送7",
-      "article_url": "https://www.nownews.com/news/6895984",
+      "article_title": "投票日超商拿鐵29元！7-11寄杯拿鐵買7送7 全家「大杯美式28元」",
+      "article_url": "https://www.nownews.com/news/6896165",
       "source_urls": [
-        "https://www.nownews.com/news/6895984",
-        "https://www.nownews.com/news/6896165"
+        "https://www.nownews.com/news/6896165",
+        "https://www.nownews.com/news/6895984"
       ],
-      "published": "2026-11-27T10:43:40+08:00",
+      "published": "2026-11-28T06:24:18+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -11769,7 +11798,7 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "11/11～12/08果昔全系列優惠均一價69元",
       "status": "active",
@@ -11779,15 +11808,17 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -11809,7 +11840,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "related",
@@ -12044,25 +12075,27 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "大杯特濃拿鐵 55件2690元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -12084,7 +12117,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -12098,25 +12131,27 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "大杯特濃拿鐵 6件330元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -12138,7 +12173,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -12152,25 +12187,27 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "大杯特濃拿鐵 80件3640元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -12192,7 +12229,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -12206,25 +12243,27 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "大杯特濃美式 55件2255元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -12246,7 +12285,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -12260,25 +12299,27 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "大杯特濃美式 6件280元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -12300,7 +12341,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -12314,25 +12355,27 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "大杯特濃美式 80件3100元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -12354,7 +12397,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -12509,6 +12552,36 @@
           "mechanism": "single_price",
           "price": 29,
           "text": "大杯美式/拿鐵特價29元"
+        }
+      ]
+    },
+    {
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
+      "store": "萊爾富",
+      "offer": "萊爾富Happy Hour週六日推出大美式／大拿鐵單杯29元優惠",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "週六",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+      "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6"
+      ],
+      "published": "2026-11-29T07:54:04+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "single_price",
+          "price": 29,
+          "text": "美式／大拿鐵10AM-2PM冰熱任選單杯29元"
         }
       ]
     },
@@ -12747,7 +12820,7 @@
       "details": ""
     },
     {
-      "image_url": "https://cdn2.ettoday.net/images/6221/e6221565.jpg",
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753986052764-295a3d21072a42398c0c9d627175ffc5-1200x900.webp?unShow=false",
       "store": "萊爾富",
       "offer": "11月27日特大杯美式/特大杯拿鐵同品項買1送1",
       "status": "active",
@@ -12760,9 +12833,9 @@
       "article_title": "4大超商「咖啡買1送1」陪你返鄉投票！ 飯糰、茶葉蛋備貨量翻倍",
       "article_url": "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html",
       "source_urls": [
+        "https://www.nownews.com/news/6896165",
         "https://www.ettoday.net/news/20261127/3278907.htm",
         "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://www.nownews.com/news/6896165",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://news.tvbs.com.tw/travel/4056859",
         "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html",
@@ -12776,20 +12849,10 @@
       "details": "",
       "promotion_mechanisms": [
         {
-          "mechanism": "single_price",
-          "price": 60,
-          "text": "特大杯美式（單杯原價60元"
-        },
-        {
-          "mechanism": "single_price",
-          "price": 70,
-          "text": "特大杯拿鐵（單杯原價70元"
-        },
-        {
           "mechanism": "buy_x_get_y",
           "buy": 1,
           "get": 1,
-          "text": "買1送1"
+          "text": "買一送一"
         }
       ]
     },
@@ -12975,7 +13038,7 @@
       ]
     },
     {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753985965026-e02c88c927514061b429e818283b78a0-1200x900.webp?unShow=false",
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753986052764-295a3d21072a42398c0c9d627175ffc5-1200x900.webp?unShow=false",
       "store": "萊爾富",
       "offer": "特大杯重乳拿鐵（原價85元），買1送1",
       "status": "active",
@@ -12988,8 +13051,8 @@
       "article_title": "超商周一咖啡優惠懶人包 全家、萊爾富「買1送1」",
       "article_url": "https://www.ettoday.net/news/20261123/3276854.htm",
       "source_urls": [
-        "https://www.nownews.com/news/6895984",
         "https://www.nownews.com/news/6896165",
+        "https://www.nownews.com/news/6895984",
         "https://www.nownews.com/news/6895644",
         "https://www.nownews.com/amp/news/6895313",
         "https://tw.stock.yahoo.com/news/%E9%A2%B1%E9%A2%A8%E5%81%87%E5%92%96%E5%95%A1%E5%84%AA%E6%83%A0-%E8%90%8A%E7%88%BE%E5%AF%8C-%E8%B2%B7-%E9%80%81-7-043900203.html",
@@ -13131,7 +13194,7 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "另外Hi café 大杯咖啡全系列有同價位第2杯只要5元的超省價",
       "status": "active",
@@ -13144,12 +13207,14 @@
       "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
       "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -13181,7 +13246,7 @@
         {
           "mechanism": "single_price",
           "price": 5,
-          "text": "大杯咖啡全系列有同價位第2杯只要5元"
+          "text": "大杯咖啡全系列，同價位第2杯只要5元"
         }
       ]
     },
@@ -13343,7 +13408,7 @@
       ]
     },
     {
-      "image_url": "https://s.yimg.com/lo/mysterio/api/f87918886ada5535601792741db88e3846b6988f20d6d61cbffa7a34ffb6a81e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fvi%2Fsetn.com.tw%2Fcf67ec61aa2b019bcba60036fcc0183c.jpg",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "11/11～12/08，黃金蕎麥茶優惠價 39元，任選2杯 70元（特大杯冰飲／大杯熱飲）",
       "status": "active",
@@ -13352,10 +13417,16 @@
       "date_text": "即日起至12月8日",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
-      "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
+        "https://ctinews.com/news/items/JmxN2Jwmx8",
+        "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
+        "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
+        "https://ctinews.com/news/items/6BalMqq2xQ",
         "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html",
         "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
@@ -13383,7 +13454,7 @@
         "https://ctinews.com/news/items/qXWQ6D9RaR",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html"
       ],
-      "published": "2026-11-27T07:37:29+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -13495,7 +13566,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "冰/熱黃金蕎麥歐蕾特價45元、2杯80元",
       "status": "active",
@@ -13504,16 +13575,18 @@
       "date_text": "即日起至12月8日",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
+      "channel_scope_text": "app",
       "article_title": "4大超商「咖啡買1送1」陪你返鄉投票！ 飯糰、茶葉蛋備貨量翻倍",
       "article_url": "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html",
@@ -13766,41 +13839,6 @@
       "details": ""
     },
     {
-      "image_url": "https://static.kmedia.com.tw/prd/2025/0926/17BD735C77B7045AC594CDDBCECC379B/893f1a0eba3e8b0004630fb672da65da.jpg",
-      "store": "萊爾富",
-      "offer": "日本濃抹抹茶拿鐵與鹿兒島濃焙茶拿鐵中熱65元、大冰75元，任選2杯99元，最殺66折",
-      "status": "verify",
-      "start_date": "",
-      "end_date": "",
-      "date_text": "活動日期尚待確認",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "周末優惠｜咖啡、抹茶拿鐵享第2杯10元 紅茶、可樂買2送2",
-      "article_url": "https://www.knews.com.tw/news/497822985DD6112D3F12CCD382FFA587",
-      "source_urls": [
-        "https://www.knews.com.tw/news/497822985DD6112D3F12CCD382FFA587"
-      ],
-      "published": "Fri, 20 Nov 2026 23:00:00 GMT",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "single_price",
-          "price": 65,
-          "text": "拿鐵與鹿兒島濃焙茶拿鐵中熱65元"
-        },
-        {
-          "mechanism": "n_cups_fixed_price",
-          "count": 2,
-          "price": 99,
-          "text": "任選2杯99元"
-        }
-      ]
-    },
-    {
       "image_url": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a211d18ee8739c981dd88a5984bc25.jpg",
       "store": "萊爾富",
       "offer": "歐蕾系列則有２杯80元優惠",
@@ -13828,6 +13866,37 @@
           "count": 2,
           "price": 80,
           "text": "２杯80元"
+        }
+      ]
+    },
+    {
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
+      "store": "萊爾富",
+      "offer": "此外，還有風味拿鐵及美式買2杯99元或特價59元的組合",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "app",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+      "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://www.knews.com.tw/news/497822985DD6112D3F12CCD382FFA587"
+      ],
+      "published": "2026-11-29T07:54:04+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "n_cups_fixed_price",
+          "count": 2,
+          "price": 99,
+          "text": "2杯99元"
         }
       ]
     },
@@ -14162,6 +14231,43 @@
     {
       "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
       "store": "萊爾富",
+      "offer": "11/26~11/28，感恩節會員限定優惠，限購兩組，大杯特濃美式、大杯特濃拿鐵買11送11",
+      "status": "expired",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "date_text": "11月28日",
+      "schedule_note": "",
+      "channel_scope": "store",
+      "channel_scope_text": "門市購買",
+      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
+      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "source_urls": [
+        "https://www.walkerland.com.tw/subject/view/425804",
+        "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://supertaste.tvbs.com.tw/pack/362668",
+        "https://supertaste.tvbs.com.tw/pack/362621",
+        "https://ctinews.com/news/items/JmxN2Jwmx8",
+        "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
+        "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
+        "https://ctinews.com/news/items/6BalMqq2xQ"
+      ],
+      "published": "2026-11-28T07:39:23+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 11,
+          "get": 11,
+          "text": "買11送11"
+        }
+      ]
+    },
+    {
+      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
+      "store": "萊爾富",
       "offer": "Hi café 大杯拿鐵30杯＋茶葉蛋30顆 萊爾富雙11購物節 Hi café 買11送11",
       "status": "active",
       "start_date": "2026-11-11",
@@ -14207,7 +14313,6 @@
       "source_urls": [
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ"
       ],
@@ -14436,44 +14541,6 @@
       ]
     },
     {
-      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
-      "store": "萊爾富",
-      "offer": "萊爾富自11月26日至28日，會員購買大杯特濃美式或大杯特濃拿鐵享買11送11",
-      "status": "expired",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_text": "11月28日",
-      "schedule_note": "",
-      "channel_scope": "store",
-      "channel_scope_text": "門市購買",
-      "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
-      "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
-      "source_urls": [
-        "https://www.walkerland.com.tw/subject/view/425804",
-        "https://www.ettoday.net/news/20261127/3278907.htm",
-        "https://ctinews.com/news/items/JmxN2Jwmx8",
-        "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://supertaste.tvbs.com.tw/pack/362668",
-        "https://supertaste.tvbs.com.tw/pack/362621",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
-        "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
-        "https://ctinews.com/news/items/6BalMqq2xQ"
-      ],
-      "published": "2026-11-27T07:37:29+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 11,
-          "get": 11,
-          "text": "買11送11"
-        }
-      ]
-    },
-    {
       "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
       "store": "萊爾富",
       "offer": "萊爾富超商推出感恩節會員限定優惠，大杯特濃美式、拿鐵買11送11，同價位第二杯只要5元",
@@ -14612,7 +14679,7 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "大杯美式38杯搭38顆茶葉蛋1111元",
       "status": "active",
@@ -14621,16 +14688,18 @@
       "date_text": "11/11-12/08",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "APP",
+      "channel_scope_text": "app",
       "article_title": "超商咖啡優惠！7-11美式拿鐵買2送2 全家、萊爾富「買1送1」",
       "article_url": "https://www.ettoday.net/news/20261116/3273004.htm",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -14837,25 +14906,27 @@
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "即日起至2027/1/26，恐龍歐蕾8件365元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -14877,32 +14948,34 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
       "details": ""
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "萊爾富",
       "offer": "即日起至2027/1/26，抹茶歐蕾8件395元",
       "status": "active",
-      "start_date": "2026-11-28",
+      "start_date": "2026-11-29",
       "end_date": "2027-01-26",
       "date_text": "即日起至2027/1/26",
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "app",
-      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
-      "article_url": "https://ctinews.com/news/items/JmxN2Jwmx8",
+      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
@@ -14924,7 +14997,7 @@
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E9%82%84%E6%9C%89%E5%AF%84%E6%9D%AF%E5%84%AA%E6%83%A0-234223830.html",
         "https://ctinews.com/news/items/pRnYgqdPaY"
       ],
-      "published": "2026-11-28T07:39:23+08:00",
+      "published": "2026-11-29T07:54:04+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -14991,28 +15064,6 @@
         "https://www.knews.com.tw/news/497822985DD6112D3F12CCD382FFA587"
       ],
       "published": "Fri, 20 Nov 2026 23:00:00 GMT",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": ""
-    },
-    {
-      "image_url": "https://cdn2.ettoday.net/images/9020/e9020562.jpg",
-      "store": "萊爾富",
-      "offer": "喬亞無糖黑咖啡，原價30元",
-      "status": "expired",
-      "start_date": "2026-11-18",
-      "end_date": "2026-11-22",
-      "date_text": "即日起至11月22日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "7-11推大耳狗、史努比聖誕水晶球 咖啡聯名Kitty可加購公仔",
-      "article_url": "https://www.ettoday.net/news/20261118/3274240.htm",
-      "source_urls": [
-        "https://www.ettoday.net/news/20261118/3274240.htm"
-      ],
-      "published": "2026-11-18T13:47:00+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -16090,7 +16141,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "OKmart",
       "offer": "7/23~12/31，特大杯莊園美式/拿鐵大杯買10送10",
       "status": "active",
@@ -16099,16 +16150,18 @@
       "date_text": "即日起至12/31",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "隨買跨店取",
+      "channel_scope_text": "app",
       "article_title": "感恩節優惠！星巴克祭買1送1 超商大杯拿鐵14杯520元",
       "article_url": "https://ctinews.com/news/items/JpnqM6w1nM",
       "source_urls": [
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
+        "https://ctinews.com/news/items/JpnqM6w1nM",
+        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://tw.news.yahoo.com/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-233729961.html"
       ],
@@ -17029,7 +17082,7 @@
       ]
     },
     {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2023/08/1691656682452-4ab4cc5bc89b4581b3dc435a0822fa58-1200x830.webp?unShow=false",
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/07/1751679346728-52ac58f7c150473f925f63fc0edd8ded-1200x800.webp?unShow=false",
       "store": "美廉社",
       "offer": "7-11買一送一：義麵23元、咖啡5元 美廉社1公斤白米60元",
       "status": "verify",
@@ -17039,13 +17092,13 @@
       "schedule_note": "",
       "channel_scope": "unknown",
       "channel_scope_text": "",
-      "article_title": "7-11投票日一早領不到咖啡！行動隨時取、集點3大服務 暫停6小時",
-      "article_url": "https://www.nownews.com/news/6895655",
+      "article_title": "本周咖啡優惠！7-11特大杯30元可寄杯 全家美式、拿鐵第2杯10元",
+      "article_url": "https://www.nownews.com/news/6896585",
       "source_urls": [
-        "https://www.nownews.com/news/6895655",
-        "https://www.nownews.com/news/6896585"
+        "https://www.nownews.com/news/6896585",
+        "https://www.nownews.com/news/6895655"
       ],
-      "published": "2026-11-27T08:29:37+08:00",
+      "published": "2026-11-29T06:27:00+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -17560,7 +17613,7 @@
     {
       "image_url": "https://storage.ctinews.com/compression/files/default/cut-1779147664-8eHld3y.jpg",
       "store": "小北百貨",
-      "offer": "11月25日至27日，特大杯美式或拿鐵享買1送1",
+      "offer": "11/25～11/27特大杯美式（原價60元）、特大杯拿鐵（原價70元）冰熱任選，享買1送1優惠！",
       "status": "expired",
       "start_date": "2026-11-25",
       "end_date": "2026-11-27",
@@ -17569,9 +17622,8 @@
       "channel_scope": "unknown",
       "channel_scope_text": "",
       "article_title": "寄杯喝最省！超商咖啡買11送11 拿鐵「10元爽喝」",
-      "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
+      "article_url": "https://ctinews.com/news/items/6BalMqq2xQ",
       "source_urls": [
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://ctinews.com/news/items/6BalMqq2xQ"
       ],
       "published": "2026-11-27T07:37:29+08:00",
@@ -17599,7 +17651,7 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
+      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
       "store": "小北百貨",
       "offer": "SHOWBA Café 大杯美式／拿鐵買 1 送 1（實際日期與門市請查公告）",
       "status": "expired",
@@ -17608,15 +17660,15 @@
       "date_text": "11月7日",
       "schedule_note": "每週三｜會員日；每週三｜週三會員日",
       "channel_scope": "app",
-      "channel_scope_text": "隨買跨店取",
+      "channel_scope_text": "app",
       "article_title": "4大超商光復節連假「咖啡買1送1、珍奶10杯360元」霜淇淋、果昔加入優惠",
       "article_url": "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86%E5%85%89%E5%BE%A9%E7%AF%80%E9%80%A3%E5%81%87-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E7%8F%8D%E5%A5%B610%E6%9D%AF360%E5%85%83-%E9%9C%9C%E6%B7%87%E6%B7%8B-%E6%9E%9C%E6%98%94%E5%8A%A0%E5%85%A5%E5%84%AA%E6%83%A0-014400310.html",
       "source_urls": [
         "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86%E5%85%89%E5%BE%A9%E7%AF%80%E9%80%A3%E5%81%87-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E7%8F%8D%E5%A5%B610%E6%9D%AF360%E5%85%83-%E9%9C%9C%E6%B7%87%E6%B7%8B-%E6%9E%9C%E6%98%94%E5%8A%A0%E5%85%A5%E5%84%AA%E6%83%A0-014400310.html",
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://ctinews.com/news/items/JpnqM6w1nM",
-        "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ"
       ],
@@ -18978,42 +19030,6 @@
       "needs_check": true,
       "category": "coffee",
       "details": ""
-    },
-    {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2024/06/1717241799052-b24c821d9b384479a5366cac0a67064c-800x526.webp?unShow=false",
-      "store": "全聯",
-      "offer": "2026年11月28日九合一選舉投票日，開喝最新5大手搖飲料優惠，《NOWNEWS今日新聞》一次整理CoCo都可買一送一、翰林茶館熊貓珍奶40元、珍煮丹2杯69元南部限定優惠、麻古...",
-      "status": "expired",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_text": "2026年11月28日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "投票日CoCo買一送一！翰林珍奶40元、珍煮丹2杯69元 麻古、萬波",
-      "article_url": "https://www.nownews.com/news/6896258",
-      "source_urls": [
-        "https://www.nownews.com/news/6896258"
-      ],
-      "published": "2026-11-28T07:39:01+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 1,
-          "get": 1,
-          "text": "買一送一"
-        },
-        {
-          "mechanism": "n_cups_fixed_price",
-          "count": 2,
-          "price": 69,
-          "text": "2杯69元"
-        }
-      ]
     },
     {
       "image_url": "https://s.yimg.com/lo/mysterio/api/3fb4cbb3eaf7f681bb3765294cb39c2fa502b1427af5700423e85d6a0d48cf5c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F521b89dd1e64d3c3a0defcfe5c41de19.jpg",
@@ -20581,12 +20597,41 @@
       "needs_check": true,
       "category": "coffee",
       "details": ""
+    },
+    {
+      "image_url": "https://s.yimg.com/lo/mysterio/api/7675a9d6fc410fc8cba292470be34033035052fdd7d5e97a257d6ad5a3491dfe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgotv_ctitv_com_tw_678%2Fc9671bd1d1cde0cdeac5bca5c672eb54.png",
+      "store": "品牌待確認",
+      "offer": "超商大杯拿鐵29元爽喝 還有超省組合價快收",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
+      "article_url": "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
+      "source_urls": [
+        "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html"
+      ],
+      "published": "Fri, 27 Nov 2026 23:39:23 GMT",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "single_price",
+          "price": 29,
+          "text": "大杯拿鐵29元"
+        }
+      ]
     }
   ],
   "scrape_report": {
     "articles_discovered": 119,
     "title_only_undated_candidates_rejected": 0,
-    "undated_verify_records_retained": 398,
+    "undated_verify_records_retained": 402,
     "scrapling_fallback_enabled": false,
     "scrapling_fallback_attempts": 0,
     "scrapling_fallback_successes": 0,
@@ -20595,7 +20640,7 @@
     "listing_discovery": {
       "nownews": {
         "ok": true,
-        "discovered": 1,
+        "discovered": 3,
         "url": "https://www.nownews.com/cat/life/"
       },
       "nownews_consumption": {
@@ -20615,7 +20660,7 @@
       },
       "ettoday": {
         "ok": true,
-        "discovered": 10,
+        "discovered": 9,
         "url": "https://www.ettoday.net/news/focus/%E6%B0%91%E7%94%9F%E6%B6%88%E8%B2%BB/"
       },
       "ebc": {
@@ -20639,7 +20684,7 @@
         "url": "https://www.louisacoffee.co/news"
       }
     },
-    "listing_articles_added_before_dedup": 100,
+    "listing_articles_added_before_dedup": 101,
     "native_rss_articles_added_before_dedup": 1,
     "native_rss_discovery": {
       "蘋果仁": {
@@ -20880,23 +20925,23 @@
         ]
       }
     },
-    "articles_fetched_successfully": 82,
-    "articles_failed_or_low_content": 37,
-    "urls_for_articles_with_no_extracted_offers": 27,
+    "articles_fetched_successfully": 86,
+    "articles_failed_or_low_content": 33,
+    "urls_for_articles_with_no_extracted_offers": 26,
     "rss_queries_failed": 0,
     "google_news_decode_failures": 0,
     "google_news_decode_budget_total": 40,
     "google_news_decode_budget_remaining": 0,
     "curated_records": 10,
-    "dynamic_records_before_dedup": 860,
+    "dynamic_records_before_dedup": 921,
     "fair_schedule": {
       "max_total": 160,
       "max_per_source": 25,
       "scheduled_by_brand": {
         "星巴克": 34,
         "7-ELEVEN": 14,
-        "全家": 16,
-        "萊爾富": 5,
+        "全家": 14,
+        "萊爾富": 6,
         "OKmart": 0,
         "美廉社": 1,
         "小北百貨": 0,
@@ -20907,8 +20952,8 @@
       },
       "brand_coverage": {
         "星巴克": 34,
-        "7-ELEVEN": 14,
-        "全家": 21,
+        "7-ELEVEN": 16,
+        "全家": 19,
         "萊爾富": 6,
         "OKmart": 1,
         "美廉社": 1,
@@ -20923,15 +20968,16 @@
         "85°C": 2,
         "85°C 官方": 10,
         "Cosmopolitan": 25,
-        "ETtoday": 11,
-        "LIFE 生活網": 2,
-        "NOWnews": 4,
-        "NOWnews 生活消費": 7,
+        "ETtoday": 10,
+        "LIFE 生活網": 1,
+        "NOWnews": 6,
+        "NOWnews 生活消費": 6,
         "NOWnews今日新聞": 2,
         "Starbucks Taiwan": 2,
         "TVBS新聞": 3,
         "Yahoo新聞": 3,
         "中天新聞": 2,
+        "中天新聞網": 1,
         "星巴克官方": 25,
         "東森財經": 3,
         "萊爾富": 2,
