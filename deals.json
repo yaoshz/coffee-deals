@@ -1,14 +1,14 @@
 {
   "processing_version": "v6.21",
   "schema_version": 2,
-  "updated_at": "2026-11-29T12:56:10.912954+08:00",
+  "updated_at": "2026-11-29T22:54:05.284427+08:00",
   "today": "2026-11-29",
-  "count": 690,
+  "count": 691,
   "counts": {
-    "active": 223,
+    "active": 224,
     "upcoming": 8,
-    "verify": 413,
-    "expired": 46
+    "verify": 420,
+    "expired": 39
   },
   "disclaimer": "資料來自近期固定保底文章、動態新聞／官方消息列表、近 30 天逐來源 Google 新聞 RSS 搜尋及已確認的結構化優惠資料。自動擷取可能因媒體防爬、網頁結構變動而漏抓；日期不完整者列為待確認。活動品項、限量、門市、會員條件與兌換規則請以來源原文及店家公告為準。",
   "deals": [
@@ -27,16 +27,16 @@
       "article_url": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=4935",
       "source_urls": [
         "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=4935",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
@@ -460,12 +460,12 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "APP",
-      "article_title": "2026好市多黑五優惠商品》11/28清單更新！入場時間與限購規則",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
       "article_url": "https://news.tvbs.com.tw/life/4052451",
       "source_urls": [
         "https://news.tvbs.com.tw/life/4052451"
       ],
-      "published": "2026-11-27T23:46:57.000Z",
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -511,12 +511,12 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "APP",
-      "article_title": "2026好市多黑五優惠商品》11/28清單更新！入場時間與限購規則",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
       "article_url": "https://news.tvbs.com.tw/life/4052451",
       "source_urls": [
         "https://news.tvbs.com.tw/life/4052451"
       ],
-      "published": "2026-11-27T23:46:57.000Z",
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -2134,6 +2134,28 @@
       ]
     },
     {
+      "image_url": "https://cdn2.ettoday.net/images/8998/e8998309.jpg",
+      "store": "星巴克",
+      "offer": "星巴克從 11／30 至 12／2 一連三天，推出「感謝日 第二杯半價」優惠活動，當天除機場管制區內門市與星巴克典藏 DREAM PLAZA 台北門市之外，全台所有門市全時段，消費者至店購買兩杯大杯或以上容量、冰熱、口味皆一致的飲料，即享第二杯半價優惠",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "星巴克11／30起推「大杯以上第二杯半價」 免聯名卡連三天優惠",
+      "article_url": "https://fashion.ettoday.net/news/3280613",
+      "source_urls": [
+        "https://fashion.ettoday.net/news/3280613"
+      ],
+      "published": "2026-11-29T18:14:00+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
       "image_url": "https://news-images.tvbs.com.tw/api/v1/image/01a15c22-cdc1-7220-9f20-a955aca14ef7.png?t=16x9&c=0,187,1000,750&w=1200&h=675",
       "store": "星巴克",
       "offer": "此外，星巴克11月30日還有第二杯半價活動",
@@ -2174,6 +2196,28 @@
         "https://fashion.ettoday.net/news/3277975"
       ],
       "published": "2026-11-26T08:53:00+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
+      "image_url": "https://cdn2.ettoday.net/images/8998/e8998309.jpg",
+      "store": "星巴克",
+      "offer": "繼感恩節後，星巴克再度推出低調優惠，不需聯名卡、不需會員，只要從 11／30 起一連三天，至店內購買 2 杯大杯以上飲品，可享第二杯半價優惠，等同 2 杯優惠 75 折，且多數門市包括景點、特色店都適用",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "星巴克11／30起推「大杯以上第二杯半價」 免聯名卡連三天優惠",
+      "article_url": "https://fashion.ettoday.net/news/3280613",
+      "source_urls": [
+        "https://fashion.ettoday.net/news/3280613"
+      ],
+      "published": "2026-11-29T18:14:00+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -2707,8 +2751,8 @@
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
         "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5404",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74280865/starbucks-free-coffee-1102",
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E6%8B%BF%E9%90%B5%E8%B2%B710%E9%80%8110-%E5%92%96%E5%95%A110%E5%85%83%E5%A4%9A%E4%B8%80%E6%9D%AF-3233512",
         "https://ctinews.com/news/items/MyWkM6Glx6",
@@ -3162,6 +3206,28 @@
         "https://news.tvbs.com.tw/life/4054391"
       ],
       "published": "2026-11-22T07:50:05.000Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
+      "image_url": "https://cdn2.ettoday.net/images/8998/e8998309.jpg",
+      "store": "星巴克",
+      "offer": "而原價及優惠飲品（含贈送或折扣飲品）如欲更換燕麥奶或杏仁奶、添加配料，或少冰/去冰補奶、補滿飲料等客製化服務，皆須另行付費",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "星巴克11／30起推「大杯以上第二杯半價」 免聯名卡連三天優惠",
+      "article_url": "https://fashion.ettoday.net/news/3280613",
+      "source_urls": [
+        "https://fashion.ettoday.net/news/3280613"
+      ],
+      "published": "2026-11-29T18:14:00+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -3636,8 +3702,8 @@
       "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
       "source_urls": [
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
-        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
@@ -3938,28 +4004,6 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "11月10日黑糖珍珠蕎麥奶茶新上市，11月10日至11月24日蕎麥系列飲品任選第2杯半價",
-      "status": "expired",
-      "start_date": "2026-11-10",
-      "end_date": "2026-11-24",
-      "date_text": "11月10日至11月24日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
-      ],
-      "published": "2026-11-09T06:15:17Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": ""
-    },
-    {
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/62277645-a865-4fb0-bdc6-31d8d9bb840b.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "11月27日至11月29日蕎麥奶茶、黑糖粉粿蕎麥茶第2杯10元",
@@ -3995,7 +4039,7 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/a6c0a6a4-d894-456e-a267-8244a43d133d.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/860f16c5-b5e5-47db-a7e3-77b9768647c7.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "7-ELEVEN「奶茶 第2杯10元",
       "status": "expired",
@@ -4003,27 +4047,22 @@
       "end_date": "2026-11-25",
       "date_text": "11/25",
       "schedule_note": "",
-      "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "7-ELEVEN「12款咖啡、茶飲優惠」11/22開賣，美式、拿鐵任選14杯520元！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+      "channel_scope": "store",
+      "channel_scope_text": "實體門市",
+      "article_title": "「星巴克買1送1」11/30今天快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
       "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115"
       ],
-      "published": "2026-11-16T02:55:45Z",
+      "published": "2026-11-27T08:21:19Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -4183,36 +4222,6 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "11月10日起更推出香草奶蓋或開心果奶蓋搭配指定茶飲任選2杯120元",
-      "status": "expired",
-      "start_date": "2026-11-11",
-      "end_date": "2026-11-13",
-      "date_text": "11月11日至11月13日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
-      ],
-      "published": "2026-11-09T06:15:17Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "n_cups_fixed_price",
-          "count": 2,
-          "price": 120,
-          "text": "任選2杯120元"
-        }
-      ]
-    },
-    {
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/62277645-a865-4fb0-bdc6-31d8d9bb840b.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "7-ELEVEN門市現做茶飲優惠 11月25日至11月27日：真心橙意青2杯130元",
@@ -4288,8 +4297,8 @@
       "article_url": "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
       "source_urls": [
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
-        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
@@ -4656,18 +4665,12 @@
       "end_date": "2026-11-25",
       "date_text": "11/25",
       "schedule_note": "",
-      "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
       "article_title": "星巴克4款「小熊冷水杯盲盒」11/10開賣，1款「隱藏版」小熊玻璃 TOGO 冷水杯搶先看！",
       "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
       "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115"
       ],
       "published": "2026-11-10T07:54:36Z",
       "source": "人工整理／新聞文章自動擷取",
@@ -4704,18 +4707,19 @@
       "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
       "source_urls": [
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
-        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
-        "https://ctinews.com/news/items/JmxN2Jwmx8",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
+        "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html",
         "https://ctinews.com/news/items/6BalMqq2xQ",
         "https://life.tw/article/%E5%AF%84%E6%9D%AF%E5%96%9D%E6%9C%80%E7%9C%81-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1%E8%B2%B711%E9%80%8111-%E6%8B%BF%E9%90%B5-10%E5%85%83%E7%88%BD%E5%96%9D-3237182",
@@ -5154,66 +5158,6 @@
           "buy": 2,
           "get": 1,
           "text": "買2送1"
-        }
-      ]
-    },
-    {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "琥珀小葉紅茶買2送2",
-      "status": "expired",
-      "start_date": "2026-11-13",
-      "end_date": "2026-11-15",
-      "date_text": "11月13日至11月15日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
-      ],
-      "published": "2026-11-09T06:15:17Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 2,
-          "get": 2,
-          "text": "買2送2"
-        }
-      ]
-    },
-    {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/452a84f1-ac1b-4948-8294-1b6f2e6d9bd8.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "輕焙烏龍/茶王烏龍買2送2",
-      "status": "expired",
-      "start_date": "2026-11-20",
-      "end_date": "2026-11-22",
-      "date_text": "11月20日到11月22日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "7-ELEVEN「7款茶飲優惠」11/10開賣，黑糖珍珠蕎麥奶茶第2杯半價、香鑽水果茶買2送2",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
-      ],
-      "published": "2026-11-09T06:15:17Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 2,
-          "get": 2,
-          "text": "買2送2"
         }
       ]
     },
@@ -5992,6 +5936,50 @@
       ]
     },
     {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/860f16c5-b5e5-47db-a7e3-77b9768647c7.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "store": "7-ELEVEN",
+      "offer": "7-11「咖啡買7送7」優惠12/1開賣，限時3天快閃，美式、拿鐵、馥芮白、燕麥拿鐵4款咖啡囤起來！",
+      "status": "upcoming",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "date_text": "12/1",
+      "schedule_note": "",
+      "channel_scope": "store",
+      "channel_scope_text": "實體門市",
+      "article_title": "「星巴克買1送1」11/30今天快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
+      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
+      "source_urls": [
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74280865/starbucks-free-coffee-1102",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383366/kebuke-beams-design-1126"
+      ],
+      "published": "2026-11-27T08:21:19Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 7,
+          "get": 7,
+          "text": "買7送7"
+        }
+      ]
+    },
+    {
       "image_url": "https://hips.hearstapps.com/hmg-prod/images/a6c0a6a4-d894-456e-a267-8244a43d133d.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
       "store": "7-ELEVEN",
       "offer": "7-11「咖啡買7送7」優惠12/1開賣，限時3天快閃，美式、拿鐵、馥芮白、燕麥拿鐵4款咖啡囤起來！",
@@ -6027,48 +6015,6 @@
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2"
       ],
       "published": "2026-11-16T02:55:45Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 7,
-          "get": 7,
-          "text": "買7送7"
-        }
-      ]
-    },
-    {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/860f16c5-b5e5-47db-a7e3-77b9768647c7.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "7-ELEVEN",
-      "offer": "7-11「咖啡買7送7」優惠12/1開賣，限時3天快閃，美式、拿鐵、馥芮白、燕麥拿鐵4款咖啡囤起來！",
-      "status": "upcoming",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "date_text": "12/1",
-      "schedule_note": "",
-      "channel_scope": "store",
-      "channel_scope_text": "實體門市",
-      "article_title": "「星巴克買1送1」11/30今天快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74280865/starbucks-free-coffee-1102",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383366/kebuke-beams-design-1126"
-      ],
-      "published": "2026-11-27T08:21:19Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -6289,6 +6235,48 @@
       "details": ""
     },
     {
+      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
+      "store": "7-ELEVEN",
+      "offer": "APP行動隨時取大杯美式或拿鐵 14杯520元",
+      "status": "active",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_text": "即日起至11月29日",
+      "schedule_note": "星期五",
+      "channel_scope": "app",
+      "channel_scope_text": "APP",
+      "article_title": "咖啡寄杯買11送11！4大超商感恩節優惠，全家10元咖啡、7-11珍珠撞奶37元都要寄杯喝",
+      "article_url": "https://www.walkerland.com.tw/subject/view/425804",
+      "source_urls": [
+        "https://www.walkerland.com.tw/subject/view/425804",
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
+        "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
+        "https://news.tvbs.com.tw/travel/4056859"
+      ],
+      "published": "2026-11-28T06:30:00+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "single_price",
+          "price": 520,
+          "text": "大杯美式」或「大杯拿鐵」14杯組合價只要520元"
+        },
+        {
+          "mechanism": "single_price",
+          "price": 37,
+          "text": "單杯僅需37元"
+        }
+      ]
+    },
+    {
       "image_url": "https://attach.setn.com/newsimages/2026/08/11/5665585-PH.jpg",
       "store": "7-ELEVEN",
       "offer": "CITY CAFE特大杯厚乳拿鐵/特大杯濃萃拿鐵任選14杯777元(限量10萬組)",
@@ -6350,44 +6338,6 @@
           "count": 14,
           "price": 520,
           "text": "任14杯520元"
-        }
-      ]
-    },
-    {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
-      "store": "7-ELEVEN",
-      "offer": "另有大杯拿鐵/美式任選14杯520元的組合優惠",
-      "status": "active",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_text": "即日起至11月29日",
-      "schedule_note": "星期五",
-      "channel_scope": "app",
-      "channel_scope_text": "app",
-      "article_title": "限時優惠！超商大杯拿鐵29元爽喝 還有超省組合價快收",
-      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
-      "source_urls": [
-        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
-        "https://www.walkerland.com.tw/subject/view/425804",
-        "https://www.ettoday.net/news/20261127/3278907.htm",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460117/7-eleven-beams-design-1126-2",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
-        "https://news.tvbs.com.tw/travel/4056859"
-      ],
-      "published": "2026-11-29T07:54:04+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "n_cups_fixed_price",
-          "count": 14,
-          "price": 520,
-          "text": "任選14杯520元"
         }
       ]
     },
@@ -6502,15 +6452,15 @@
       "article_url": "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E7%87%92%E4%BB%99%E8%8D%89%E8%B2%B71%E9%80%811-%E5%92%96%E5%95%A110%E5%85%83-%E9%BB%91%E4%BA%94%E5%84%AA%E6%83%A0%E5%BF%AB%E6%90%B6-001500530.html",
       "source_urls": [
         "https://www.walkerland.com.tw/subject/view/425804",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
@@ -8979,36 +8929,6 @@
       ]
     },
     {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/0d39a424-45d5-4863-a4c4-4c2866469da0.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "全家",
-      "offer": "不管你是每天都需要一杯咖啡醒腦的上班族，還是喜歡酸甜果昔的愛好者，通通都能趁這波買一送一活動直接喝到飽，一起來看看！",
-      "status": "expired",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-25",
-      "date_text": "11月23日起至11月25日",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "全家「咖啡買1送1」11/23起開賣，限時3天美式、拿鐵、白烏龍等5款飲品通通半價優惠！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126"
-      ],
-      "published": "2026-11-23T06:26:52Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 1,
-          "get": 1,
-          "text": "買一送一"
-        }
-      ]
-    },
-    {
       "image_url": "https://cdn2.ettoday.net/images/8932/e8932134.jpg",
       "store": "全家",
       "offer": "全家「連續5天5好康」11月27日至12月1日推出，同商品「買1送1」的品項有：雪碧600ml、UCC艾洛瑪紅茶咖啡、百吉巧克力脆皮大雪糕、杜老爺淇淋巧酥甜筒",
@@ -9070,35 +8990,30 @@
     {
       "image_url": "https://media.nownews.com/nn_media/thumbnail/2023/04/1680708696938-b4e9d0bdf9ab4fe3b70266dad58686af-1200x675.jpg?unShow=false",
       "store": "全家",
-      "offer": "大單品美式買一送一",
+      "offer": "柳丁橙柚綠10元 7-11美式拿鐵買1送1",
       "status": "expired",
       "start_date": "2026-11-23",
       "end_date": "2026-11-23",
       "date_text": "11/23",
       "schedule_note": "",
-      "channel_scope": "app",
-      "channel_scope_text": "OPENPOINT",
-      "article_title": "全家「咖啡買1送1」11/23起開賣，限時3天美式、拿鐵、白烏龍等5款飲品通通半價優惠！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
+      "channel_scope": "store",
+      "channel_scope_text": "實體門市",
+      "article_title": "限5天！7-11買一送一：義麵23元、咖啡5元 美廉社1公斤白米60元",
+      "article_url": "https://www.nownews.com/news/6895577",
       "source_urls": [
         "https://www.nownews.com/news/6895577",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74546106/starbucks-free-coffee-1127",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74460030/7-eleven-hello-kitty-1126",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515813/familymart-1125",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74472845/starbucks-free-coffee-1123",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74398125/7-eleven-1126-1",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503892/7-11-tea-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74354047/starbucks-free-coffee-1116",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115",
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74515085/7-eleven-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74537633/7-11-coffee-1126",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74353309/starbucks-free-coffee-1109",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74371514/7-eleven-1115-4"
+        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74383298/starbucks-togo-1115"
       ],
-      "published": "2026-11-23T06:26:52Z",
+      "published": "2026-11-26T00:07:00+08:00",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -9180,36 +9095,6 @@
           "buy": 1,
           "get": 1,
           "text": "買1送1"
-        }
-      ]
-    },
-    {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/0d39a424-45d5-4863-a4c4-4c2866469da0.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "全家",
-      "offer": "酷繽果任選買一送一",
-      "status": "expired",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-25",
-      "date_text": "11/23–11/25",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "全家「咖啡買1送1」11/23起開賣，限時3天美式、拿鐵、白烏龍等5款飲品通通半價優惠！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74503103/familymart-1126"
-      ],
-      "published": "2026-11-23T06:26:52Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "related",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 1,
-          "get": 1,
-          "text": "買一送一"
         }
       ]
     },
@@ -9334,23 +9219,23 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278211-Xq4IWuP.png",
+      "image_url": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795766043320-2c300d41f2fa41c387b885ac878c4139-850x446.webp",
       "store": "全家",
       "offer": "11月27日至12月1日門市緊接著祭出「大杯特濃美式」與「特大杯柳丁橙柚綠」第2杯10元",
       "status": "active",
       "start_date": "2026-11-27",
       "end_date": "2026-12-01",
-      "date_text": "11/27－12/01",
+      "date_text": "11月27日至12月1日",
       "schedule_note": "",
       "channel_scope": "app",
-      "channel_scope_text": "app",
+      "channel_scope_text": "APP",
       "article_title": "咖啡寄杯買11送11！4大超商感恩節優惠，全家10元咖啡、7-11珍珠撞奶37元都要寄杯喝",
       "article_url": "https://www.walkerland.com.tw/subject/view/425804",
       "source_urls": [
-        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
         "https://www.walkerland.com.tw/subject/view/425804",
-        "https://ctinews.com/news/items/4OaZ6drJa6",
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
         "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html"
@@ -9361,6 +9246,43 @@
       "category": "coffee",
       "details": "",
       "promotion_mechanisms": [
+        {
+          "mechanism": "second_cup_discount",
+          "value": 10,
+          "unit": "元",
+          "text": "第2杯10元"
+        }
+      ]
+    },
+    {
+      "image_url": "https://media.nownews.com/nn_media/thumbnail/2026/01/1768474680869-865075d819004d30b0ad1ec8c421a0fc-1200x675.webp?unShow=false",
+      "store": "全家",
+      "offer": "7-11特大杯30元可寄杯 全家美式、拿鐵第2杯10元",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "選後不哭了！肯德基「蛋撻買6送6」只有5天 全場嗨爆24元吃到爽",
+      "article_url": "https://www.nownews.com/news/6896669",
+      "source_urls": [
+        "https://www.nownews.com/news/6896669",
+        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-3228141",
+        "https://www.knews.com.tw/news/497822985DD6112D3F12CCD382FFA587"
+      ],
+      "published": "2026-11-29T13:51:33+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "single_price",
+          "price": 30,
+          "text": "特大杯30元"
+        },
         {
           "mechanism": "second_cup_discount",
           "value": 10,
@@ -9647,43 +9569,6 @@
       ]
     },
     {
-      "image_url": "https://storage.ctinews.com/compression/files/default/cut-1789278214-vWXrkTs.png",
-      "store": "全家",
-      "offer": "大厚奶拿鐵同品項 第2杯10元",
-      "status": "verify",
-      "start_date": "",
-      "end_date": "",
-      "date_text": "活動日期尚待確認",
-      "schedule_note": "",
-      "channel_scope": "unknown",
-      "channel_scope_text": "",
-      "article_title": "限時優惠！超商大杯特濃拿鐵10元爽喝 還有超省組合價快囤",
-      "article_url": "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-3228141",
-      "source_urls": [
-        "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E7%89%B9%E6%BF%83%E6%8B%BF%E9%90%B510%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E5%9B%A4-3228141",
-        "https://www.knews.com.tw/news/497822985DD6112D3F12CCD382FFA587"
-      ],
-      "published": "2026-11-21T08:19:50+08:00",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "coffee",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "second_cup_discount",
-          "value": 10,
-          "unit": "元",
-          "text": "第2杯10元"
-        },
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 10,
-          "get": 5,
-          "text": "買10送5"
-        }
-      ]
-    },
-    {
       "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/07/1751679346728-52ac58f7c150473f925f63fc0edd8ded-1200x800.webp?unShow=false",
       "store": "全家",
       "offer": "大杯特濃拿鐵第二杯10元",
@@ -9735,8 +9620,8 @@
       "article_url": "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
       "source_urls": [
         "https://life.tw/article/%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B529%E5%85%83%E7%88%BD%E5%96%9D-%E9%82%84%E6%9C%89%E8%B6%85%E7%9C%81%E7%B5%84%E5%90%88%E5%83%B9%E5%BF%AB%E6%94%B6-3239987",
-        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://ctinews.com/news/items/4OaZ6drJa6",
         "https://ctinews.com/news/items/JmxN2Jwmx8",
         "https://life.tw/article/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-3238907",
         "https://tw.news.yahoo.com/%E8%A6%81%E5%96%9D%E8%A6%81%E5%BF%AB-%E8%B6%85%E5%95%86%E5%92%96%E5%95%A1-%E5%8F%AA%E8%A6%815%E5%85%83-%E8%B2%B711%E9%80%8111%E5%89%A9%E4%BB%8A%E5%A4%A9-233923558.html"
@@ -10548,36 +10433,6 @@
         "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318829/hi-life-1111-1114"
       ],
       "published": "2026-11-03T07:38:33Z",
-      "source": "人工整理／新聞文章自動擷取",
-      "needs_check": true,
-      "category": "related",
-      "details": "",
-      "promotion_mechanisms": [
-        {
-          "mechanism": "buy_x_get_y",
-          "buy": 2,
-          "get": 2,
-          "text": "買2送2"
-        }
-      ]
-    },
-    {
-      "image_url": "https://hips.hearstapps.com/hmg-prod/images/2fdb3d03-fd7c-42a7-a1cd-66d64e458618.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "store": "全家",
-      "offer": "霜淇淋「 買2送2",
-      "status": "expired",
-      "start_date": "2026-11-05",
-      "end_date": "2026-11-05",
-      "date_text": "11/5",
-      "schedule_note": "",
-      "channel_scope": "store",
-      "channel_scope_text": "全台門市",
-      "article_title": "星巴克「太妃核果風味那堤」11/3重磅回歸開賣，「太妃核果風味冷萃咖啡」同步限時登場！",
-      "article_url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1",
-      "source_urls": [
-        "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74318491/starbucks-1106-1"
-      ],
-      "published": "2026-11-03T06:25:56Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "related",
@@ -12820,7 +12675,7 @@
       "details": ""
     },
     {
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2025/08/1753986052764-295a3d21072a42398c0c9d627175ffc5-1200x900.webp?unShow=false",
+      "image_url": "https://cdn2.ettoday.net/images/6221/e6221565.jpg",
       "store": "萊爾富",
       "offer": "11月27日特大杯美式/特大杯拿鐵同品項買1送1",
       "status": "active",
@@ -12833,8 +12688,8 @@
       "article_title": "4大超商「咖啡買1送1」陪你返鄉投票！ 飯糰、茶葉蛋備貨量翻倍",
       "article_url": "https://tw.news.yahoo.com/4%E5%A4%A7%E8%B6%85%E5%95%86-%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-%E9%99%AA%E4%BD%A0%E8%BF%94%E9%84%89%E6%8A%95%E7%A5%A8-%E9%A3%AF%E7%B3%B0-%E8%8C%B6%E8%91%89%E8%9B%8B%E5%82%99%E8%B2%A8%E9%87%8F%E7%BF%BB%E5%80%8D-001500079.html",
       "source_urls": [
-        "https://www.nownews.com/news/6896165",
         "https://www.ettoday.net/news/20261127/3278907.htm",
+        "https://www.nownews.com/news/6896165",
         "https://ctinews.com/news/items/JpnqM6w1nM",
         "https://life.tw/article/%E6%84%9F%E6%81%A9%E7%AF%80%E5%84%AA%E6%83%A0-%E6%98%9F%E5%B7%B4%E5%85%8B%E7%A5%AD%E8%B2%B71%E9%80%811-%E8%B6%85%E5%95%86%E5%A4%A7%E6%9D%AF%E6%8B%BF%E9%90%B514%E6%9D%AF520%E5%85%83-3235423",
         "https://news.tvbs.com.tw/travel/4056859",
@@ -12849,10 +12704,20 @@
       "details": "",
       "promotion_mechanisms": [
         {
+          "mechanism": "single_price",
+          "price": 60,
+          "text": "特大杯美式（單杯原價60元"
+        },
+        {
+          "mechanism": "single_price",
+          "price": 70,
+          "text": "特大杯拿鐵（單杯原價70元"
+        },
+        {
           "mechanism": "buy_x_get_y",
           "buy": 1,
           "get": 1,
-          "text": "買一送一"
+          "text": "買1送1"
         }
       ]
     },
@@ -14236,7 +14101,7 @@
       "start_date": "2026-11-28",
       "end_date": "2026-11-28",
       "date_text": "11月28日",
-      "schedule_note": "",
+      "schedule_note": "週五",
       "channel_scope": "store",
       "channel_scope_text": "門市購買",
       "article_title": "要喝要快！超商咖啡「只要5元」 買11送11剩今天",
@@ -17096,6 +16961,7 @@
       "article_url": "https://www.nownews.com/news/6896585",
       "source_urls": [
         "https://www.nownews.com/news/6896585",
+        "https://www.nownews.com/news/6896669",
         "https://www.nownews.com/news/6895655"
       ],
       "published": "2026-11-29T06:27:00+08:00",
@@ -17892,7 +17758,29 @@
       ]
     },
     {
-      "image_url": "https://cdn2.ettoday.net/images/5934/e5934581.jpg",
+      "image_url": "https://cdn2.ettoday.net/images/8998/e8998309.jpg",
+      "store": "路易莎",
+      "offer": "路易莎 11 月底前針對黑卡會員，也續推上午 11 點前咖啡第二杯半價優惠",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "星巴克11／30起推「大杯以上第二杯半價」 免聯名卡連三天優惠",
+      "article_url": "https://fashion.ettoday.net/news/3280613",
+      "source_urls": [
+        "https://fashion.ettoday.net/news/3280613"
+      ],
+      "published": "2026-11-29T18:14:00+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
+      "image_url": "https://cdn2.ettoday.net/images/8998/e8998309.jpg",
       "store": "路易莎",
       "offer": "路易莎咖啡11月底前，也針對旗下黑卡會員，推出上午 11 點前咖啡第二杯半價，而店內超越精品系列，本月也推出雲南白桃厭氧水洗 G1 咖啡，原價 160 元，特價 130 元優惠",
       "status": "verify",
@@ -17905,6 +17793,7 @@
       "article_title": "星巴克今推「大杯以上買一送一」 免會員限定9小時現買現賺",
       "article_url": "https://fashion.ettoday.net/news/3278655",
       "source_urls": [
+        "https://fashion.ettoday.net/news/3280613",
         "https://fashion.ettoday.net/news/3278655"
       ],
       "published": "2026-11-26T08:53:00+08:00",
@@ -20000,6 +19889,36 @@
       ]
     },
     {
+      "image_url": "https://news-images.tvbs.com.tw/api/v1/image/01a22724-b955-724e-9989-bb900939c118.jpg?t=16x9&c=0,0,1706,960&w=1200&h=675",
+      "store": "品牌待確認",
+      "offer": "Ripple 假日下午茶券： 每張 600 元，現場買 10 送 1，平均每張只要 545 元",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "高雄冬季旅展優惠懶人包一次看！郵輪現折2萬、餐券26折起",
+      "article_url": "https://news.tvbs.com.tw/life/4058264",
+      "source_urls": [
+        "https://news.tvbs.com.tw/life/4058264"
+      ],
+      "published": "2026-11-29T11:56:04.000Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": "",
+      "promotion_mechanisms": [
+        {
+          "mechanism": "buy_x_get_y",
+          "buy": 10,
+          "get": 1,
+          "text": "買 10 送 1"
+        }
+      ]
+    },
+    {
       "image_url": "https://s.yimg.com/lo/mysterio/api/a862faa9359ea710388c8c5298993b06b76722c0342373464a6ed5e51df02d8e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fchinatimes.com.tw%2F2d717977878ec07bdcf29820166c2ea2.jpg_up.jpg",
       "store": "品牌待確認",
       "offer": "此外，品牌11月好友禮倒數中，包括可可甜心新品、可冰可溫的葡萄柚果茶、無咖啡人氣品手作仙草凍乳，線上任選2大杯可享85元優惠，每人享6張券共12杯手搖飲的優惠，月底用甜甜價喝手搖飲",
@@ -20173,12 +20092,12 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "APP",
-      "article_title": "2026好市多黑五優惠商品》11/28清單更新！入場時間與限購規則",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
       "article_url": "https://news.tvbs.com.tw/life/4052451",
       "source_urls": [
         "https://news.tvbs.com.tw/life/4052451"
       ],
-      "published": "2026-11-27T23:46:57.000Z",
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -20201,6 +20120,50 @@
         "https://www.ettoday.net/news/20261125/3278306.htm"
       ],
       "published": "2026-11-25T16:08:00+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
+      "image_url": "https://news-images.tvbs.com.tw/api/v1/image/01a1ed95-0ee2-71f5-acab-70550b9f00f5.jpg?t=16x9&c=0,0,1200,675&w=1200&h=675",
+      "store": "品牌待確認",
+      "offer": "PHILIPS 飛利浦 全自動義式咖啡機，折價6000元",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "APP",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
+      "article_url": "https://news.tvbs.com.tw/life/4052451",
+      "source_urls": [
+        "https://news.tvbs.com.tw/life/4052451"
+      ],
+      "published": "2026-11-29T08:57:20.000Z",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
+      "image_url": "https://news-images.tvbs.com.tw/api/v1/image/01a1ed95-0ee2-71f5-acab-70550b9f00f5.jpg?t=16x9&c=0,0,1200,675&w=1200&h=675",
+      "store": "品牌待確認",
+      "offer": "VILSON 米森 無加糖分離大豆蛋白飲(可可/紅茶/原味)，折價280元",
+      "status": "verify",
+      "start_date": "",
+      "end_date": "",
+      "date_text": "活動日期尚待確認",
+      "schedule_note": "",
+      "channel_scope": "app",
+      "channel_scope_text": "APP",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
+      "article_url": "https://news.tvbs.com.tw/life/4052451",
+      "source_urls": [
+        "https://news.tvbs.com.tw/life/4052451"
+      ],
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -20267,6 +20230,28 @@
         "https://www.ettoday.net/news/20261126/3278712.htm"
       ],
       "published": "2026-11-26T10:41:00+08:00",
+      "source": "人工整理／新聞文章自動擷取",
+      "needs_check": true,
+      "category": "coffee",
+      "details": ""
+    },
+    {
+      "image_url": "https://news-images.tvbs.com.tw/api/v1/image/01a1ed95-0ee2-71f5-acab-70550b9f00f5.jpg?t=16x9&c=0,0,1200,675&w=1200&h=675",
+      "store": "品牌待確認",
+      "offer": "【最新消息11/29更新】好市多黑五進入第7天，明（30）日再推出多款限時優惠，包括PHILIPS的85吋MINILED顯示器、ELECTROLUX伊萊克斯獨立式洗碗機都折價1萬元，飛利浦全自動義式咖啡機折價6000元，大同全不鏽鋼電鍋折價420元，好自在液體衛生棉、巴黎萊雅玻尿酸豐盈洗髮露等居家與食品優惠",
+      "status": "active",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_text": "11/29",
+      "schedule_note": "星期一",
+      "channel_scope": "unknown",
+      "channel_scope_text": "",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
+      "article_url": "https://news.tvbs.com.tw/life/4052451",
+      "source_urls": [
+        "https://news.tvbs.com.tw/life/4052451"
+      ],
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -20408,12 +20393,12 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "APP",
-      "article_title": "2026好市多黑五優惠商品》11/28清單更新！入場時間與限購規則",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
       "article_url": "https://news.tvbs.com.tw/life/4052451",
       "source_urls": [
         "https://news.tvbs.com.tw/life/4052451"
       ],
-      "published": "2026-11-27T23:46:57.000Z",
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -20430,12 +20415,12 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "APP",
-      "article_title": "2026好市多黑五優惠商品》11/28清單更新！入場時間與限購規則",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
       "article_url": "https://news.tvbs.com.tw/life/4052451",
       "source_urls": [
         "https://news.tvbs.com.tw/life/4052451"
       ],
-      "published": "2026-11-27T23:46:57.000Z",
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -20520,12 +20505,12 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "APP",
-      "article_title": "2026好市多黑五優惠商品》11/28清單更新！入場時間與限購規則",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
       "article_url": "https://news.tvbs.com.tw/life/4052451",
       "source_urls": [
         "https://news.tvbs.com.tw/life/4052451"
       ],
-      "published": "2026-11-27T23:46:57.000Z",
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -20563,12 +20548,12 @@
       "schedule_note": "",
       "channel_scope": "app",
       "channel_scope_text": "APP",
-      "article_title": "2026好市多黑五優惠商品》11/28清單更新！入場時間與限購規則",
+      "article_title": "2026好市多黑五優惠商品》11/30清單更新！入場時間與限購規則",
       "article_url": "https://news.tvbs.com.tw/life/4052451",
       "source_urls": [
         "https://news.tvbs.com.tw/life/4052451"
       ],
-      "published": "2026-11-27T23:46:57.000Z",
+      "published": "2026-11-29T08:57:20.000Z",
       "source": "人工整理／新聞文章自動擷取",
       "needs_check": true,
       "category": "coffee",
@@ -20629,9 +20614,9 @@
     }
   ],
   "scrape_report": {
-    "articles_discovered": 119,
+    "articles_discovered": 117,
     "title_only_undated_candidates_rejected": 0,
-    "undated_verify_records_retained": 402,
+    "undated_verify_records_retained": 409,
     "scrapling_fallback_enabled": false,
     "scrapling_fallback_attempts": 0,
     "scrapling_fallback_successes": 0,
@@ -20640,12 +20625,12 @@
     "listing_discovery": {
       "nownews": {
         "ok": true,
-        "discovered": 3,
+        "discovered": 2,
         "url": "https://www.nownews.com/cat/life/"
       },
       "nownews_consumption": {
         "ok": true,
-        "discovered": 8,
+        "discovered": 7,
         "url": "https://www.nownews.com/cat/life/smart-life/"
       },
       "tvbs": {
@@ -20684,12 +20669,12 @@
         "url": "https://www.louisacoffee.co/news"
       }
     },
-    "listing_articles_added_before_dedup": 101,
-    "native_rss_articles_added_before_dedup": 1,
+    "listing_articles_added_before_dedup": 99,
+    "native_rss_articles_added_before_dedup": 3,
     "native_rss_discovery": {
       "蘋果仁": {
         "ok": true,
-        "discovered": 1,
+        "discovered": 3,
         "url": "https://applealmond.com/feed"
       }
     },
@@ -20925,43 +20910,43 @@
         ]
       }
     },
-    "articles_fetched_successfully": 86,
-    "articles_failed_or_low_content": 33,
-    "urls_for_articles_with_no_extracted_offers": 26,
+    "articles_fetched_successfully": 81,
+    "articles_failed_or_low_content": 36,
+    "urls_for_articles_with_no_extracted_offers": 27,
     "rss_queries_failed": 0,
     "google_news_decode_failures": 0,
     "google_news_decode_budget_total": 40,
     "google_news_decode_budget_remaining": 0,
     "curated_records": 10,
-    "dynamic_records_before_dedup": 921,
+    "dynamic_records_before_dedup": 1036,
     "fair_schedule": {
       "max_total": 160,
       "max_per_source": 25,
       "scheduled_by_brand": {
-        "星巴克": 34,
+        "星巴克": 35,
         "7-ELEVEN": 14,
         "全家": 14,
         "萊爾富": 6,
         "OKmart": 0,
         "美廉社": 1,
         "小北百貨": 0,
-        "路易莎": 11,
+        "路易莎": 10,
         "85°C": 12,
         "cama": 0,
-        "全聯": 3
+        "全聯": 1
       },
       "brand_coverage": {
-        "星巴克": 34,
+        "星巴克": 35,
         "7-ELEVEN": 16,
-        "全家": 19,
+        "全家": 18,
         "萊爾富": 6,
         "OKmart": 1,
         "美廉社": 1,
         "小北百貨": 0,
-        "路易莎": 11,
+        "路易莎": 10,
         "85°C": 12,
         "cama": 0,
-        "全聯": 3
+        "全聯": 1
       },
       "scheduled_by_source": {
         "7-ELEVEN": 3,
@@ -20970,8 +20955,8 @@
         "Cosmopolitan": 25,
         "ETtoday": 10,
         "LIFE 生活網": 1,
-        "NOWnews": 6,
-        "NOWnews 生活消費": 6,
+        "NOWnews": 5,
+        "NOWnews 生活消費": 4,
         "NOWnews今日新聞": 2,
         "Starbucks Taiwan": 2,
         "TVBS新聞": 3,
@@ -20981,7 +20966,7 @@
         "星巴克官方": 25,
         "東森財經": 3,
         "萊爾富": 2,
-        "蘋果仁": 3,
+        "蘋果仁": 4,
         "路易莎官方": 10
       }
     },
